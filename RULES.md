@@ -231,7 +231,7 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | ✦ **The King** | ⚡ **On play:** Start another betting round immediately. When it ends, take 1 dragon from the pot for each player still in. |
-| **The Queen** | ↺ **Reaction:** When any player uses an on-play power, you may discard The Queen to cancel that power completely. |
+| **The Queen** | ↺ **Reaction:** When another player plays a card, you may discard The Queen to cancel its on-play power completely. |
 
 ### Rank 13: one card
 | Name | Power |
