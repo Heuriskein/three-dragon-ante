@@ -53,8 +53,6 @@ At the start of every round, the dealer shuffles all 49 cards together and deals
 6. The crier counts as having played their card for the first lap.
 7. If the crier folds, leave the cry where it is. It still sets the cry for the round, but it no longer belongs to anyone. The next player to the crier's left who is still in leads from then on.
 
-*Crying with The Dragon is called a **roar**. The Dragon is completely safe in the nest, and nothing outranks it. The main way to beat a roar is The Hanged Man, which turns the prestige upside down and makes The Dragon the roarer's worst card. (The Lovers and The Prince can count as 13, but that only ties The Dragon, and the tie is decided by the next cards.) So every other player has to decide whether a 13-dragon ante is worth it. Anyone who calls a roar either holds The Hanged Man and expects to win a very expensive round, is bluffing that they hold it, or is a fool. Most players fold, which usually leaves the roarer winning a pot that holds only their own 13 dragons. It is widely considered a terrible play.*
-
 ### 3.3 The laps
 The round has **three laps**, and the crier leads each one.
 
@@ -265,31 +263,3 @@ Cards marked ✦ are the original designs.
 - **The Herald and Temperance change the cry for betting and for powers.** They don't change the cry card's rank at the prestige, or an ante already paid.
 - **The Usurer and The World** make payments at the prestige, so the player who owes them can't fold to escape (3.5).
 - **The Mirror against powers that hit everyone** (The Tower, The Moon, The Emperor): these powers don't target anyone, so The Mirror can't redirect them.
-
----
-
-## 7. The Best Possible Opening Hand
-
-### The Priestess, The Dragon and The King (1, 13, 12)
-
-**Why it is the strongest:**
-
-1. **It wins either way up.** You hold the only 13 and one of the two 12s, so normally your top two cards beat everyone else's. If The Hanged Man turns the prestige upside down, your Priestess is the only 1 in the deck, so your lowest card wins instead.
-2. **It takes two blows to beat.** While The Priestess is in play, nothing can touch you, your Dragon or your King. To beat you, an opponent has to get rid of The Priestess first and then hit you again:
-   - remove The Priestess, then remove The Dragon;
-   - or steal The Priestess and turn the prestige upside down, so the thief holds the only 1.
-   Losing The Priestess alone isn't enough: you still hold 13 and 12.
-3. **The King earns extra dragons.** It forces an extra betting round on a table full of players who know they are losing, and when it ends you take a dragon for each of them.
-4. **How to play it.** If you aren't the crier, play The Priestess first, then The Dragon, then The King. If you are the crier, cry with The King. The nest keeps it safe, and it sets a 12-dragon ante. Never cry with The Priestess, because she has no power in the nest. Never roar.
-
-**What can still beat it:**
-- **Two blows** in the same round, as above.
-- **Rank changes the other player makes to their own cards.** An opponent can count The Prince as 13, because your King is in another player's tableau. With The Queen and any card ranked 2 or higher, that beats your 13, 12, 1. The Lovers with another 7 and The Queen also beats you. Both combinations are very rare.
-- **The opening.** Before The Priestess is in play, the players who act before you can still reach your hand. The Witch can discard your Dragon, and The Burglar can steal it.
-- **The money problem.** The hand is so obviously strong once it hits the table that sensible players fold early. You win a small pot instead of a big one.
-
-**Odds:** any one player is dealt this exact hand about once in **18,424 deals**.
-
-**Why not The Priestess, The Hanged Man and a third card?** Play The Priestess in lap 1 and The Hanged Man in lap 2, and only you hold a 1 under the reversal. But a single blow breaks it. A Thief, Mercenary or Magician that takes The Priestess hands the thief the only 1, under your own reversal. Once The Priestess is discarded, your lowest card is a 3 at best. That loses to either 2, and The Hanged Man itself is now unprotected. Opponents hold at least one card that can take or discard The Priestess in 65% (3 players) to 90% (5 players) of deals.
-
-> **Honourable mention, the hustler's hand: The Hanged Man, The Fool and The Assassin (3, 2, 2).** You hold both 2s, so while The Hanged Man is in play, only one card in the deck can beat your lowest card: The Priestess, the only 1. Your shown hand tells her owner exactly when to stay in. The catch is timing. Playing The Hanged Man shows your hand, and it has to be played by the second lap. Playing it in the second lap, after a lap of high cards and raises, gives the table only one lap to answer. You need The Hanged Man to survive that lap. Everyone has now seen your two 2s and knows exactly what to aim at. The Executioner or The Knight can discard The Hanged Man, which is your highest card, and The Judge can name 2. Hold The Assassin back for the third lap: you can use it on whoever might hold the answer. It is a gamble, but it is the hand most likely to win a *big* pot.
