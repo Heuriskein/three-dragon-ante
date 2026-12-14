@@ -221,7 +221,7 @@ Cards marked ✦ are the original designs.
 | ✦ **The Burglar** | ⚡ | Take a card from the hand of another player without looking. Then give that player a card from your hand. It may be the one you just took; if it was your only card, it has to be. |
 | **The Highwayman** | ⚡ | Each player who hasn't played a card yet this lap pays you 2 dragons. |
 | **The World** | ◆ | If you win the prestige, each other player still in pays you dragons equal to the cry. |
-| **The Herald** | ◆ | The cry counts as 9. If Temperance is also in play, both have no effect. |
+| **The Herald** | ◆ | The value of the cry is 9 (the cry card's rank at the prestige is unaffected). If Temperance is also in play, both have no effect. |
 | **The Beggar** | ⚡ | If your tableau holds the lowest face-up card in any tableau, cries included (ties count), take 5 dragons from the pot. Otherwise, take 1. |
 
 ### Rank 10: four cards
@@ -230,7 +230,7 @@ Cards marked ✦ are the original designs.
 | **The Champion** | ◆ | You win every tie at the prestige that you are part of. |
 | **The Bard** | ⚡ | Take 1 dragon from the pot for each card in your tableau. |
 | **The Inquisitor** | ⚡ | Choose another player. They show their hand to the whole table. |
-| **Temperance** | ◆ | The cry counts as 1. If The Herald is also in play, both have no effect. |
+| **Temperance** | ◆ | The value of the cry is 1 (the cry card's rank at the prestige is unaffected). If The Herald is also in play, both have no effect. |
 
 ### Rank 11: three cards
 | Name | Kind | Power |
