@@ -6,7 +6,7 @@
 
 ## Roaring
 
-Crying with The Dragon is called a **roar**. The Dragon is completely safe in the nest, and only one card can outrank it: The Lovers, which can count as 14 when paired with another 7. There are two ways to beat a roar. The Hanged Man turns the prestige upside down and makes The Dragon the roarer's worst card. The Lovers simply beats it, but the pair sits face up for laps, and The Judge naming 7 wipes out both. (The Prince can count as 13, but that only ties The Dragon, and the tie is decided by the next cards.) So every other player has to decide whether a 13-dragon ante is worth it. Anyone who calls a roar either holds The Hanged Man or a shot at The Lovers and expects to win a very expensive round, is bluffing, or is a fool. Most players fold, which usually leaves the roarer winning a pot that holds only their own 13 dragons. It is widely considered a terrible play.
+Crying with The Dragon is called a **roar**. The Dragon is completely safe in the nest, and only one card can outrank it: The Lovers, which can count as 14 when paired with another 7. There are two ways to beat a roar. The Hanged Man turns the prestige upside down and makes The Dragon the roarer's worst card. The Lovers simply beats it, but it sits face up for laps, and The Judge naming 7 discards it. (Its partner can hide in the nest or face down, but The Lovers can't.) (The Prince can count as 13, but that only ties The Dragon, and the tie is decided by the next cards.) So every other player has to decide whether a 13-dragon ante is worth it. Anyone who calls a roar either holds The Hanged Man or a shot at The Lovers and expects to win a very expensive round, is bluffing, or is a fool. Most players fold, which usually leaves the roarer winning a pot that holds only their own 13 dragons. It is widely considered a terrible play.
 
 ## The Final Betting Round
 
@@ -38,7 +38,7 @@ In practice, the betting round after the second lap is usually the last one that
 
 **What can still beat it:**
 - **Two blows** in the same round, as above.
-- **The Lovers.** An opponent with The Lovers and another 7 counts it as 14, which beats your Dragon outright. This is the hand's most realistic threat. Your Priestess can't stop it, because it's a change they make to their own card, but you can see it coming: the pair sits face up for laps.
+- **The Lovers.** An opponent with The Lovers and another 7 counts it as 14, which beats your Dragon outright. This is the hand's most realistic threat. Your Priestess can't stop it, because it's a change they make to their own card, but you can see it coming: The Lovers sits face up for laps, even if its partner is hidden in the nest or face down.
 - **The Prince.** An opponent can count The Prince as 13, because your King is in another player's tableau. With The Queen and any card ranked 2 or higher, that beats your 13, 12, 1. This is very rare.
 - **The opening.** Before The Priestess is in play, the players who act before you can still reach your hand. The Witch can discard your Dragon, and The Burglar can steal it.
 - **The money problem.** The hand is so obviously strong once it hits the table that sensible players fold early. You win a small pot instead of a big one.

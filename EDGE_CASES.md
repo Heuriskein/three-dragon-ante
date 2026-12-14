@@ -34,3 +34,7 @@
   - ~~The Highwayman: does a skipped player count as "hasn't played yet"?~~ *Decided: yes, they pay (Rulings).*
   - The Burglar and The Witch: what happens if the target's hand is empty? Can The Burglar give back the card it just took? *Decided: yes. If The Burglar was your last card, you have to give it back, so the "no effect" exception is gone (card text).*
   - ~~The rank table's "Copies" row suggests duplicate cards.~~ *Renamed "Cards".*
+
+## Second review (2026-12-14)
+
+- [x] **17. The Lovers' partner.** *Decided: a 7 in the nest counts, and so does a face-down 7 revealed at the prestige. A face-down Lovers has no power. The Judge naming 7 still breaks the pair by discarding The Lovers (Rulings, card text, NOTES.md).* Can the other 7 be the cry, or a face-down card?

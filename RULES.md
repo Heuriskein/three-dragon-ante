@@ -197,7 +197,7 @@ Cards marked ✦ are the original designs.
 ### Rank 7: seven cards
 | Name | Kind | Power |
 |---|---|---|
-| **The Lovers** | ◆ | If another rank-7 card is in your tableau at the prestige, The Lovers may count as rank 14. |
+| **The Lovers** | ◆ | If another rank-7 card is in your tableau at the prestige, The Lovers may count as rank 14. Your cry and your revealed face-down cards count as that other 7 (see Rulings). |
 | **The Juggler** | ⚡ | Immediately play another card from your hand. It activates. You skip your next turn this round. If you have no cards in hand, no effect. |
 | **The Hermit** | ◆ | While The Hermit is in your tableau, every card you play is played face down (see 4, Face-down cards). The Hermit itself is played face up. |
 | **The Merchant** | ⚡ | Swap a card in your hand with a card in your tableau, other than The Merchant. The card you put into play doesn't activate its on-play power. If you have no cards in hand, no effect. |
@@ -269,6 +269,10 @@ Cards marked ✦ are the original designs.
   - The Merchant puts it into play without its on-play power, which means without the reveal. The same goes for a Hanged Man played by a player under The Sorcerer.
   - Under The Hermit it is played face down, so it never has any power, not even at the prestige.
 - **Nothing to remember:** a skipped on-play power is simply over. Whether an ongoing power works can always be read from the table: the card must be face up, in a tableau, and outside the nest. Cards turned face up at the prestige don't count: they never have powers. The only things to remember are the delayed effects of The Sorcerer, The Juggler and The Jailer, and those all end with the round.
+- **Pairing The Lovers:**
+  - The other 7 can be anywhere in your tableau, including the nest. The Lovers only checks its rank, so the nest doesn't stop it. Discarding The Lovers itself still breaks the pair, for example with The Judge naming 7.
+  - A face-down 7 counts once it is revealed at the prestige, because its rank is known by then.
+  - The Lovers itself works only if it's face up. A face-down Lovers has no power, so when it is revealed at the prestige it is just a 7.
 - **The Herald and Temperance change the cry for betting and for powers.** They don't change the cry card's rank at the prestige, or an ante already paid.
 - **The Usurer and The World** make payments at the prestige, so the player who owes them can't fold to escape (3.5).
 - **The Usurer's debt goes with the card.** Its payment is part of its ongoing power, so it works for whoever's tableau it is in. If The Thief, The Wizard or The Magician moves The Usurer into another tableau, the new owner owes the payment at the prestige. The dragons taken when it was played stay with the player who played it. If The Usurer is discarded, nobody owes anything.
