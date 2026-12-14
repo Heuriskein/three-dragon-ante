@@ -216,7 +216,7 @@ Cards marked ✦ are the original designs.
 ### Rank 9: five cards
 | Name | Kind | Power |
 |---|---|---|
-| ✦ **The Burglar** | ⚡ | Take a card from the hand of another player. Give that player a card from your hand. If you have no cards left in hand, this card has no effect. |
+| ✦ **The Burglar** | ⚡ | If the burglar was the last card in your hand, no effect. Otherwise, take a card from the hand of another player without looking. Give that player a card from your hand. |
 | **The Highwayman** | ⚡ | Each player who hasn't played a card yet this lap pays you 2 dragons. |
 | **The World** | ◆ | If you win the prestige, each other player still in pays you dragons equal to the cry. |
 | **The Herald** | ◆ | The cry counts as 9. If Temperance is also in play, both have no effect. |
