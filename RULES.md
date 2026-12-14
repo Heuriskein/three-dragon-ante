@@ -191,7 +191,7 @@ Cards marked ✦ are the original designs.
 | **The Judge** | ⚡ **On play:** Name a rank. Discard every card of that rank from every tableau, except The Judge. |
 | **The Knight** | ⚡ **On play:** Challenge another player. If either of you has no cards outside the nest, no effect. Otherwise, compare your highest card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. |
 | **The Jailer** | ⚡ **On play:** Choose another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn this round, one after the other. Both activate. If they have no next turn, the extra card goes in face down at the prestige (3.6). |
-| **The Mirror** | ↺ **Reaction:** When a power targets you or a card in your tableau, you may turn The Mirror sideways and move that one target to a new one. Choose it as if you had used the power: it must be legal, and it can be the original caster, but not you. |
+| **The Mirror** | ↺ **Reaction:** When a power targets you or a card in your tableau, you may turn The Mirror sideways to redirect that target. Pick a new one the power could legally target, other than you or your cards. It can be the player who used the power. That player still does everything else the power says. |
 | **The Moon** | ⚡ **On play:** Every player with cards in hand passes one card from their hand to the next player on their left who also has cards in hand. |
 
 ### Rank 7: seven cards
