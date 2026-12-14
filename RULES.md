@@ -275,4 +275,8 @@ Cards marked ✦ are the original designs.
 - **A split pot counts as losing,** for The Usurer and The World alike. The World pays nothing to a player who split the pot. A player who holds The Usurer pays twice the cry into the pot even if they are one of the players splitting it. The payment goes in before the split, so splitting two ways, they get half of it back.
 - **Your own powers don't let you fold** (3.5). A player holding The Usurer can't escape it by playing The Emperor and folding to their own payment, and a player holding The Pilgrim can't collect from it that way.
 - **The Highwayman and skipped turns:** a player who skipped their turn this lap (The Jailer, The Juggler) hasn't played yet, so they pay.
+- **Redirecting with The Mirror:**
+  - When you choose the new target, you count as the player who used the power. "Another player" can therefore be the original caster, but never you. Everything else stays with the original caster: they still pay, take or look.
+  - The Mirror moves only one target. If a power picks a player and a card in their tableau (The Mercenary), moving the player moves the card choice to the new player's tableau.
+  - The Queen can still cancel a power after The Mirror has redirected it.
 - **The Mirror against powers that hit everyone** (The Tower, The Moon, The Emperor): these powers don't target anyone, so The Mirror can't redirect them.
