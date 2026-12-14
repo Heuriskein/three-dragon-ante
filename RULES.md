@@ -124,7 +124,7 @@ Every power is one of three kinds. Each power on a card starts with its kind.
 | ◆ **Ongoing** | Whenever the card is face up in a tableau, outside the nest. It works for whoever's tableau the card is in, and stops as soon as the card leaves. |
 | ↺ **Reaction** | Like ongoing, but used once. To use it, turn the card sideways. A sideways card can't react again, but it still counts at the prestige. |
 
-- **Targeting:** a power **targets** a player or a card when it makes its user pick that specific player or card. Powers that hit everyone, or that name a rank, don't target.
+- **Targeting:** a power targets only if its text says "target".
 - **Valid targets:** a target is valid only if all of the power can happen to it. If any part would be prevented (for example by The Priestess, The Armorer, the nest or an empty hand), choose another target. Parts that begin with "if" or "may" don't count, because they are allowed not to happen. If there is no valid target, the power has no effect.
 - **Order:** an on-play power resolves fully before the next player acts. If several players want to react to the same power, go left from the player who played it. A cancelled power can't also be redirected.
 - **"Another player"** always means a player who is still in.
@@ -145,8 +145,8 @@ Cards marked ✦ are the original designs.
 ### Rank 2: two cards
 | Name | Power |
 |---|---|
-| **The Fool** | ⚡ **On play:** Choose a card in another player's tableau that has only an on-play power. Resolve that power now as if you had played it ("this card" means The Fool). The Fool stays rank 2. |
-| **The Assassin** | ⚡ **On play:** Pay another player dragons equal to the cry. They fold. |
+| **The Fool** | ⚡ **On play:** Target a card in another player's tableau that has only an on-play power. Resolve that power now as if you had played it ("this card" means The Fool). The Fool stays rank 2. |
+| **The Assassin** | ⚡ **On play:** Target another player. Pay them dragons equal to the cry. They fold. |
 
 ### Rank 3: three cards
 | Name | Power |
@@ -158,8 +158,8 @@ Cards marked ✦ are the original designs.
 ### Rank 4: four cards
 | Name | Power |
 |---|---|
-| ✦ **The Wizard** | ⚡ **On play:** Swap tableaus with another player. Cannot be used on a player with a different number of cards in play. Cries don't count, and they stay where they are. The Wizard does count, and moves with your tableau. Moved cards don't activate their on-play powers. |
-| **The Executioner** | ⚡ **On play:** Choose another player. If they have no cards outside the nest, no effect. Otherwise, discard the highest-ranked card in their tableau, not counting the nest. If cards tie for highest, its owner chooses which one goes. |
+| ✦ **The Wizard** | ⚡ **On play:** Target another player with the same number of cards in play as you, and swap tableaus with them. Cries don't count, and they stay where they are. The Wizard does count, and moves with your tableau. Moved cards don't activate their on-play powers. |
+| **The Executioner** | ⚡ **On play:** Target another player. If they have no cards outside the nest, no effect. Otherwise, discard the highest-ranked card in their tableau, not counting the nest. If cards tie for highest, its owner chooses which one goes. |
 | **The Necromancer** | ⚡ **On play:** Put any card from the discard pile into your tableau. It doesn't activate its on-play power. |
 | **The Tax Collector** | ⚡ **On play:** Take dragons from the pot equal to the number of cards in all tableaus, cries and this card included. If the pot holds fewer, take nothing and fold. |
 
@@ -167,18 +167,18 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | **The Tower** | ⚡ **On play:** Discard every card of rank 11 or higher from every tableau, your own included. |
-| **The Magician** | ⚡ **On play:** Swap any two cards in play. They may be in any tableaus, including the same one. Neither card activates its on-play power. |
-| **The Devil** | ⚡ **On play:** Put The Devil into another player's tableau, not your own. They may fold now. ◆ **Ongoing:** You can't choose to fold and you don't take part in betting. Instead, at the start of each betting round, pay dragons equal to the cry into the pot. |
-| **The Mercenary** | ⚡ **On play:** Pay another player 5 dragons. Take a card of your choice from their tableau and put it into yours. It doesn't activate its on-play power. |
-| **The Witch** | ⚡ **On play:** Look at another player's hand and discard one card from it. They draw a replacement from the deck. |
+| **The Magician** | ⚡ **On play:** Target any two cards in play and swap them. They may be in any tableaus, including the same one. Neither card activates its on-play power. |
+| **The Devil** | ⚡ **On play:** Target another player and put The Devil into their tableau. They may fold now. ◆ **Ongoing:** You can't choose to fold and you don't take part in betting. Instead, at the start of each betting round, pay dragons equal to the cry into the pot. |
+| **The Mercenary** | ⚡ **On play:** Target another player and a card in their tableau. Pay them 5 dragons and put that card into your tableau. It doesn't activate its on-play power. |
+| **The Witch** | ⚡ **On play:** Target another player. Look at their hand and discard one card from it. They draw a replacement from the deck. |
 
 ### Rank 6: six cards
 | Name | Power |
 |---|---|
-| ✦ **The Thief** | ⚡ **On play:** Swap this card with a card in another player's tableau. Neither card activates its on-play power. |
+| ✦ **The Thief** | ⚡ **On play:** Target a card in another player's tableau and swap this card with it. Neither card activates its on-play power. |
 | **The Judge** | ⚡ **On play:** Name a rank. Discard every card of that rank from every tableau, except The Judge. |
-| **The Knight** | ⚡ **On play:** Challenge another player. If either of you has no cards outside the nest, no effect. Otherwise, compare your highest card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. |
-| **The Jailer** | ⚡ **On play:** Choose another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn this round, one after the other. Both activate. If they have no next turn, the extra card goes in face down at the prestige (3.6). |
+| **The Knight** | ⚡ **On play:** Target another player to challenge. If either of you has no cards outside the nest, no effect. Otherwise, compare your highest card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. |
+| **The Jailer** | ⚡ **On play:** Target another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn this round, one after the other. Both activate. If they have no next turn, the extra card goes in face down at the prestige (3.6). |
 | **The Mirror** | ↺ **Reaction:** When a power targets you or a card in your tableau, you may turn The Mirror sideways to redirect that target. Pick a new one the power could legally target, other than you or your cards. It can be the player who used the power. That player still does everything else the power says. |
 | **The Moon** | ⚡ **On play:** Every player with cards in hand passes one card from their hand to the next player on their left who also has cards in hand. |
 
@@ -190,15 +190,15 @@ Cards marked ✦ are the original designs.
 | **The Hermit** | ◆ **Ongoing:** Every card you play is played face down (see 4, Face-down cards). The Hermit itself is played face up. |
 | **The Merchant** | ⚡ **On play:** If you have no cards in hand, no effect. Otherwise, swap a card in your hand with a card in your tableau, other than The Merchant. The card you put into play doesn't activate its on-play power. |
 | **The Star** | ⚡ **On play:** If you have no cards in hand, no effect. Otherwise, look at the top three cards of the deck. You may swap one card from your hand with one of them. Put the three back in any order. |
-| **The Sorcerer** | ⚡ **On play:** Choose another player. The next card they play this round doesn't activate its on-play power. |
-| **The Wheel of Fortune** | ⚡ **On play:** Choose two other players with the same number of cards in hand. They swap hands. |
+| **The Sorcerer** | ⚡ **On play:** Target another player. The next card they play this round doesn't activate its on-play power. |
+| **The Wheel of Fortune** | ⚡ **On play:** Target two other players with the same number of cards in hand. They swap hands. |
 
 ### Rank 8: six cards
 | Name | Power |
 |---|---|
 | **The Armorer** | ◆ **Ongoing:** Other players' powers can't discard, swap, steal or move cards in your tableau, and cards that would evaluate rank for one of these effects ignore your tableau. |
 | **The Emperor** | ⚡ **On play:** Every player still in, you included, adds dragons equal to the cry to the pot. |
-| **The Spy** | ⚡ **On play:** Look at another player's hand. |
+| **The Spy** | ⚡ **On play:** Target another player and look at their hand. |
 | **The Usurer** | ⚡ **On play:** Take dragons from the pot equal to the cry. ◆ **Ongoing:** If you don't win the prestige outright (a split counts as losing), pay twice the cry into the pot before it is awarded. If you fold before the prestige, you owe nothing. |
 | **The Cleric** | ⚡ **On play:** If you have no cards in hand, or the discard pile is empty, no effect. Otherwise, swap a card in your hand with the top card of the discard pile. |
 | **The Gravedigger** | ⚡ **On play:** If you have no cards in hand, no effect. Otherwise, discard a card from your hand and draw a replacement from the deck. |
@@ -206,7 +206,7 @@ Cards marked ✦ are the original designs.
 ### Rank 9: five cards
 | Name | Power |
 |---|---|
-| ✦ **The Burglar** | ⚡ **On play:** Take a card from the hand of another player without looking. Then give that player a card from your hand. It may be the one you just took; if it was your only card, it has to be. |
+| ✦ **The Burglar** | ⚡ **On play:** Target another player. Take a card from their hand without looking. Then give them a card from your hand. It may be the one you just took; if it was your only card, it has to be. |
 | **The Highwayman** | ⚡ **On play:** Each player who hasn't played a card yet this lap pays you 2 dragons. |
 | **The World** | ◆ **Ongoing:** If you win the prestige outright (not a split), each other player still in pays you dragons equal to the cry. |
 | **The Herald** | ◆ **Ongoing:** If Temperance is also in play, no effect. Otherwise, the value of the cry is 9 (the cry card's rank at the prestige is unaffected). |
@@ -217,7 +217,7 @@ Cards marked ✦ are the original designs.
 |---|---|
 | **The Champion** | ◆ **Ongoing:** You win every tie at the prestige that you are part of. |
 | **The Bard** | ⚡ **On play:** Take 1 dragon from the pot for each card in your tableau. |
-| **The Inquisitor** | ⚡ **On play:** Choose another player. They show their hand to the whole table. |
+| **The Inquisitor** | ⚡ **On play:** Target another player. They show their hand to the whole table. |
 | **Temperance** | ◆ **Ongoing:** If The Herald is also in play, no effect. Otherwise, the value of the cry is 1 (the cry card's rank at the prestige is unaffected). |
 
 ### Rank 11: three cards
