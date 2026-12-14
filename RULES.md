@@ -128,11 +128,20 @@ Every power is one of three kinds. The kind is printed on the card.
 - **Order:** an on-play power resolves fully before the next player acts. If several players want to react to the same power, go left from the player who played it. A cancelled power can't also be redirected.
 - **"Another player"** always means a player who is still in.
 - **Discarded** cards go face up to the top of the discard pile.
-- **Swapped cards trade places.** A card moved into another tableau doesn't trigger its on-play power, but its ongoing power works in its new place.
+- **Swapped cards trade places.** A card moved into another tableau doesn't trigger its on-play power, but its ongoing power works in its new place. A moved card keeps its facing: a sideways card stays sideways, and a face-down card stays face down.
+- **Re-entering play:** a card that enters play from a hand or the discard pile always enters upright (not sideways), so a used reaction is ready again.
+- **Face-down cards** (from The Hermit):
+  - They have no powers, not even after they are revealed at the prestige.
+  - Their owner may look at them at any time.
+  - Powers that check rank skip them, because the rank is unknown: The Tower, The Judge, The Executioner, The Knight and The Beggar.
+  - Powers that pick a card can pick a face-down card blind. This includes The Thief, The Mercenary and The Magician, and The Wizard's tableau swap moves them along.
+  - A discarded face-down card goes face up to the discard pile.
 - **Payments:** if a power makes you pay more than you have, pay everything you have. Before the prestige, you may fold instead of paying (4.5).
+- **Taking from the pot:** if a power takes more than the pot holds, take what's there. The Tax Collector is the exception.
 - **Hand size:** every power that gives you a card also takes one away, so you always have exactly as many cards as turns left to play them. The Juggler and The Jailer change *when* you play, not *how many* cards you play.
 - **Rule changes can't be blocked.** These are The Hanged Man, The Herald, Temperance and the extra betting round from The King. Neither can players' changes to their own cards' ranks, such as The Lovers and The Prince.
-- **Protection** (The Priestess, The Armorer, The Hermit) stops powers that would take, move, swap, discard, look at or change your protected cards, or make you pay or fold. This includes powers that hit everyone, such as The Tower or The Moon: those powers simply skip you.
+- **Protection** (The Priestess, The Armorer) stops powers that would take, move, swap, discard, look at or change your protected cards, or make you pay or fold. This includes powers that hit everyone, such as The Tower or The Moon: those powers simply skip you.
+- **The Priestess doesn't protect herself.** She can be discarded, stolen, swapped or moved like any other card. When a power picks a card by rank, ignore protected cards. For example, The Executioner discards your highest *unprotected* card, which is often The Priestess. A stolen Priestess protects her new owner.
 
 ## 6. The Cards
 
@@ -141,7 +150,7 @@ Cards marked ✦ are the original designs.
 ### Rank 1: one card
 | Name | Kind | Power |
 |---|---|---|
-| ✦ **The Miser** | ⚡ | Immediately take half the pot (rounded down) and fold. |
+| ✦ **The Priestess** | ◆ | No other player's cards can affect you, or any card in your tableau except The Priestess herself. |
 
 ### Rank 2: two cards
 | Name | Kind | Power |
@@ -152,7 +161,7 @@ Cards marked ✦ are the original designs.
 ### Rank 3: three cards
 | Name | Kind | Power |
 |---|---|---|
-| ✦ **The Priestess** | ◆ | No other player's cards can affect you. |
+| ✦ **The Miser** | ⚡ | Immediately take half the pot (rounded down) and fold. |
 | **The Hanged Man** | ⚡ ◆ | When you play The Hanged Man, show your hand to the table. If you have no cards left in hand, fold. While The Hanged Man is in a tableau, the prestige is turned upside down: the **lowest** cards win. Compare lowest first, then second-lowest, and so on. |
 | **The Moneylender** | ⚡ | Each other player pays you dragons equal to the cry. |
 
@@ -162,7 +171,7 @@ Cards marked ✦ are the original designs.
 | ✦ **The Wizard** | ⚡ | Swap tableaus with another player. Cannot be used on a player with a different number of cards in play. Cries don't count, and they stay where they are. The Wizard does count, and moves with your tableau. |
 | **The Executioner** | ⚡ | Discard the highest-ranked card in another player's tableau. If cards tie for highest, its owner chooses which one goes. |
 | **The Necromancer** | ⚡ | Put any card from the discard pile into your tableau. |
-| **The Tax Collector** | ⚡ | Take dragons from the pot equal to the number of cards in all tableaus, cries and this card included. If the pot holds fewer, take all of it and the round ends at once, with no prestige. |
+| **The Tax Collector** | ⚡ | Take dragons from the pot equal to the number of cards in all tableaus, cries and this card included. If the pot holds fewer, take nothing and fold. |
 
 ### Rank 5: five cards
 | Name | Kind | Power |
@@ -188,7 +197,7 @@ Cards marked ✦ are the original designs.
 |---|---|---|
 | **The Lovers** | ◆ | If another rank-7 card is in your tableau at the prestige, The Lovers counts as rank 13. |
 | **The Juggler** | ⚡ | Immediately play another card from your hand. It activates. You skip your next turn. If you have no cards in hand, no effect. |
-| **The Hermit** | ◆ | You play your cards face down. Face-down cards have no powers, and no power can affect them. At the prestige they are revealed and count for their rank only; their powers never work. |
+| **The Hermit** | ◆ | While The Hermit is in your tableau, every card you play is played face down (see 5, Face-down cards). The Hermit itself is played face up. |
 | **The Merchant** | ⚡ | Swap a card in your hand with a card in your tableau, other than The Merchant. The card you put into play doesn't activate its on-play power. If you have no cards in hand, no effect. |
 | **The Star** | ⚡ | Look at the top three cards of the deck. You may swap one card from your hand with one of them. Put the three back in any order. If you have no cards in hand, no effect. |
 | **The Sorcerer** | ⚡ | Choose another player. The next card they play doesn't activate its on-play power. |
@@ -260,23 +269,26 @@ Cards marked ✦ are the original designs.
 
 ## 8. The Best Possible Opening Hand
 
-### The Priestess, The Dragon and The King (3, 13, 12)
+### The Priestess, The Dragon and The King (1, 13, 12)
 
 **Why it is the strongest:**
 
-1. **Almost nothing can touch it.** Once The Priestess is in play, no other player's card can affect you. That covers every common threat to a strong hand: The Tower, The Assassin, The Executioner, The Thief, The Witch, The Burglar, The Wizard and the rest.
-2. **Nobody can beat it on rank.** You hold the only 13 and one of the two 12s, so your top two cards beat everyone else's.
+1. **It wins either way up.** You hold the only 13 and one of the two 12s, so normally your top two cards beat everyone else's. If The Hanged Man turns the prestige upside down, your Priestess is the only 1 in the deck, so your lowest card wins instead.
+2. **It takes two blows to beat.** While The Priestess is in play, nothing can touch you, your Dragon or your King. To beat you, an opponent has to get rid of The Priestess first and then hit you again:
+   - remove The Priestess, then remove The Dragon;
+   - or steal The Priestess and turn the prestige upside down, so the thief holds the only 1.
+   Losing The Priestess alone isn't enough: you still hold 13 and 12.
 3. **The King earns extra dragons.** It forces an extra betting round on a table full of players who know they are losing, and when it ends you take a dragon for each of them.
 4. **How to play it.** If you aren't the crier, play The Priestess first, then The Dragon, then The King. If you are the crier, cry with The King. The cry spot keeps it safe, and it sets a 12-dragon ante. Never cry with The Priestess, because she has no power in the cry spot. Never roar.
 
 **What can still beat it:**
-- **The Hanged Man.** It changes the rules, so The Priestess can't block it. Under the reversal, your hand becomes one of the worst at the table.
-- **Rank changes the other player makes to their own cards.** An opponent can count The Prince as 13, because your King is in another player's tableau. With The Queen and any card ranked 4 or higher, that beats your 13, 12, 3. The Lovers with another 7 and The Queen also beats you. Both combinations are very rare.
-- **The opening.** Before The Priestess is in play, players earlier in the first lap can reach your hand. The Witch can discard your Dragon, and The Burglar can steal it.
+- **Two blows** in the same round, as above.
+- **Rank changes the other player makes to their own cards.** An opponent can count The Prince as 13, because your King is in another player's tableau. With The Queen and any card ranked 2 or higher, that beats your 13, 12, 1. The Lovers with another 7 and The Queen also beats you. Both combinations are very rare.
+- **The opening.** Before The Priestess is in play, the players who act before you can still reach your hand. The Witch can discard your Dragon, and The Burglar can steal it.
 - **The money problem.** The hand is so obviously strong once it hits the table that sensible players fold early. You win a small pot instead of a big one.
-
-**Why not The Dragon, The King and The Queen (13, 12, 12)?** On rank it is perfect, and nobody can even tie its first two cards. But The Queen stops only one power, and only one that targets a card in play. That leaves it open to The Tower, which targets no one and takes all three cards; to The Assassin, which targets you rather than a card; and to any attack on your hand. Each of those cards turns up in about a quarter of deals.
 
 **Odds:** any one player is dealt this exact hand about once in **18,424 deals**.
 
-> **Honourable mention, the hustler's hand: The Hanged Man, The Fool and The Assassin (3, 2, 2).** You hold both 2s, and the only lower card, The Miser, folds when it is played. So while The Hanged Man is in play, nobody can beat your lowest card. The catch is timing. Playing The Hanged Man shows your hand, and it has to be played by the second lap. Playing it in the second lap, after a lap of high cards and raises, gives the table only one lap to answer. You need The Hanged Man to survive that lap. Everyone has now seen your two 2s and knows exactly what to aim at. The Executioner or The Knight can discard The Hanged Man, which is your highest card, and The Judge can name 2. Hold The Assassin back for the third lap: you can use it on whoever might hold the answer. It is a gamble, but it is the hand most likely to win a *big* pot.
+**Why not The Priestess, The Hanged Man and a third card?** Play The Priestess in lap 1 and The Hanged Man in lap 2, and only you hold a 1 under the reversal. But a single blow breaks it. A Thief, Mercenary or Magician that takes The Priestess hands the thief the only 1, under your own reversal. Once The Priestess is discarded, your lowest card is a 3 at best. That loses to either 2, and The Hanged Man itself is now unprotected. Opponents hold at least one card that can take or discard The Priestess in 65% (3 players) to 90% (5 players) of deals.
+
+> **Honourable mention, the hustler's hand: The Hanged Man, The Fool and The Assassin (3, 2, 2).** You hold both 2s, so while The Hanged Man is in play, only one card in the deck can beat your lowest card: The Priestess, the only 1. Your shown hand tells her owner exactly when to stay in. The catch is timing. Playing The Hanged Man shows your hand, and it has to be played by the second lap. Playing it in the second lap, after a lap of high cards and raises, gives the table only one lap to answer. You need The Hanged Man to survive that lap. Everyone has now seen your two 2s and knows exactly what to aim at. The Executioner or The Knight can discard The Hanged Man, which is your highest card, and The Judge can name 2. Hold The Assassin back for the third lap: you can use it on whoever might hold the answer. It is a gamble, but it is the hand most likely to win a *big* pot.
