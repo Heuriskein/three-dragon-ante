@@ -120,7 +120,7 @@ Every power is one of three kinds. The kind is printed on the card.
 
 | Kind | When it works |
 |---|---|
-| ⚡ **On play** | Once, when the card is played from your hand into your tableau (not as the cry). It never triggers again, even if the card moves later. |
+| ⚡ **On play** | Once, when the card is played from your hand into your tableau (not as the cry). Moving between tableaus never triggers it again. But cards have no memory: a card that goes back to a hand (for example, with The Merchant) triggers again when it is next played. |
 | ◆ **Ongoing** | Whenever the card is face up in a tableau, outside the nest. (A face-down card revealed at the prestige never has a power.) It works for whoever's tableau the card is in, and stops as soon as the card leaves. Nobody has to remember anything: look at the table. |
 | ↺ **Reaction** | Like ongoing, but used once. To use it, turn the card sideways. A sideways card can't react again, but it still counts at the prestige. |
 
