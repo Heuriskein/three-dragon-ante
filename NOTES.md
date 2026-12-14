@@ -6,7 +6,7 @@
 
 ## Roaring
 
-Crying with The Dragon is called a **roar**. The Dragon is completely safe in the nest, and nothing outranks it. The main way to beat a roar is The Hanged Man, which turns the prestige upside down and makes The Dragon the roarer's worst card. (The Lovers and The Prince can count as 13, but that only ties The Dragon, and the tie is decided by the next cards.) So every other player has to decide whether a 13-dragon ante is worth it. Anyone who calls a roar either holds The Hanged Man and expects to win a very expensive round, is bluffing that they hold it, or is a fool. Most players fold, which usually leaves the roarer winning a pot that holds only their own 13 dragons. It is widely considered a terrible play.
+Crying with The Dragon is called a **roar**. The Dragon is completely safe in the nest, and only one card can outrank it: The Lovers, which can count as 14 when paired with another 7. There are two ways to beat a roar. The Hanged Man turns the prestige upside down and makes The Dragon the roarer's worst card. The Lovers simply beats it, but the pair sits face up for laps, and The Judge naming 7 wipes out both. (The Prince can count as 13, but that only ties The Dragon, and the tie is decided by the next cards.) So every other player has to decide whether a 13-dragon ante is worth it. Anyone who calls a roar either holds The Hanged Man or a shot at The Lovers and expects to win a very expensive round, is bluffing, or is a fool. Most players fold, which usually leaves the roarer winning a pot that holds only their own 13 dragons. It is widely considered a terrible play.
 
 ## The Final Betting Round
 
@@ -28,7 +28,7 @@ In practice, the betting round after the second lap is usually the last one that
 
 **Why it is the strongest:**
 
-1. **It wins either way up.** You hold the only 13 and one of the two 12s, so normally your top two cards beat everyone else's. If The Hanged Man turns the prestige upside down, your Priestess is the only 1 in the deck, so your lowest card wins instead.
+1. **It wins either way up.** You hold the only 13 and one of the two 12s, so normally your top two cards beat everyone else's. Only a completed Lovers (14) outranks them. If The Hanged Man turns the prestige upside down, your Priestess is the only 1 in the deck, so your lowest card wins instead.
 2. **It takes two blows to beat.** While The Priestess is in play, nothing can touch you, your Dragon or your King. To beat you, an opponent has to get rid of The Priestess first and then hit you again:
    - remove The Priestess, then remove The Dragon;
    - or steal The Priestess and turn the prestige upside down, so the thief holds the only 1.
@@ -38,7 +38,8 @@ In practice, the betting round after the second lap is usually the last one that
 
 **What can still beat it:**
 - **Two blows** in the same round, as above.
-- **Rank changes the other player makes to their own cards.** An opponent can count The Prince as 13, because your King is in another player's tableau. With The Queen and any card ranked 2 or higher, that beats your 13, 12, 1. The Lovers with another 7 and The Queen also beats you. Both combinations are very rare.
+- **The Lovers.** An opponent with The Lovers and another 7 counts it as 14, which beats your Dragon outright. This is the hand's most realistic threat. Your Priestess can't stop it, because it's a change they make to their own card, but you can see it coming: the pair sits face up for laps.
+- **The Prince.** An opponent can count The Prince as 13, because your King is in another player's tableau. With The Queen and any card ranked 2 or higher, that beats your 13, 12, 1. This is very rare.
 - **The opening.** Before The Priestess is in play, the players who act before you can still reach your hand. The Witch can discard your Dragon, and The Burglar can steal it.
 - **The money problem.** The hand is so obviously strong once it hits the table that sensible players fold early. You win a small pot instead of a big one.
 

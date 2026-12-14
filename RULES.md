@@ -197,7 +197,7 @@ Cards marked ✦ are the original designs.
 ### Rank 7: seven cards
 | Name | Kind | Power |
 |---|---|---|
-| **The Lovers** | ◆ | If another rank-7 card is in your tableau at the prestige, The Lovers may count as rank 13. |
+| **The Lovers** | ◆ | If another rank-7 card is in your tableau at the prestige, The Lovers may count as rank 14. |
 | **The Juggler** | ⚡ | Immediately play another card from your hand. It activates. You skip your next turn this round. If you have no cards in hand, no effect. |
 | **The Hermit** | ◆ | While The Hermit is in your tableau, every card you play is played face down (see 4, Face-down cards). The Hermit itself is played face up. |
 | **The Merchant** | ⚡ | Swap a card in your hand with a card in your tableau, other than The Merchant. The card you put into play doesn't activate its on-play power. If you have no cards in hand, no effect. |
