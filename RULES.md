@@ -79,16 +79,12 @@ A player with The Devil in their tableau doesn't take part in betting. Skip them
 - Taking back a raise so that a player can stay in is generally allowed. Some players do it as a bluff.
 
 ### 3.5 Folding
-**You may fold only when you are required to put dragons into the pot or pay another player.** That happens:
-- when you have to pay the ante, including the ante on your own cry;
+You may fold only:
+- instead of paying the ante, including the ante on your own cry;
 - during betting, when there is a bet you would have to call;
-- when another player's power makes you pay, as The Moneylender, The Highwayman and The Emperor do.
+- when a power says you may.
 
-Your own powers never let you fold. You can't fold to pay for The Emperor you played, or fold instead of paying for your own Assassin or Mercenary.
-
-You may never fold when you could brood instead. You may also never fold once the prestige has begun: **payments due at the prestige (The Usurer, The World) must be made**.
-
-You also fold whenever a power says you do.
+You must fold whenever a power says you do.
 
 When you fold:
 - your tableau goes face up to the discard pile, except for a cry, which stays in the nest (3.2);
@@ -153,7 +149,7 @@ Cards marked ✦ are the original designs.
 |---|---|
 | ✦ **The Miser** | ⚡ **On play:** Immediately take half the pot (rounded down) and fold. |
 | **The Witch** | ⚡ **On play:** Target another player. Look at their hand and discard one card from it. They draw a replacement from the deck. |
-| **The Moneylender** | ⚡ **On play:** Each other player pays you dragons equal to the cry. |
+| **The Moneylender** | ⚡ **On play:** Each other player pays you dragons equal to the cry or folds. |
 
 ### Rank 4: four cards
 | Name | Power |
@@ -197,7 +193,7 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | **The Blacksmith** | ◆ **Ongoing:** During other players' on-play powers, cards in your tableau are ignored by anything that would discard or move them. |
-| **The Emperor** | ⚡ **On play:** Every player still in, you included, adds dragons equal to the cry to the pot. |
+| **The Emperor** | ⚡ **On play:** Every player still in, you included, adds dragons equal to the cry to the pot. Other players may fold instead. |
 | **The Spy** | ⚡ **On play:** Target another player and look at their hand. |
 | **The Usurer** | ⚡ **On play:** Take dragons from the pot equal to the cry. ◆ **Ongoing:** If you don't win the prestige outright (a split counts as losing), pay twice the cry into the pot before it is awarded. If you fold before the prestige, you owe nothing. |
 | **The Cleric** | ⚡ **On play:** If you have no cards in hand, or the discard pile is empty, no effect. Otherwise, swap a card in your hand with the top card of the discard pile. |
@@ -207,7 +203,7 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | ✦ **The Burglar** | ⚡ **On play:** Target another player. Take a card from their hand without looking. Then give them a card from your hand. It may be the one you just took; if it was your only card, it has to be. |
-| **The Highwayman** | ⚡ **On play:** Each player who hasn't played a card yet this lap pays you 2 dragons. |
+| **The Highwayman** | ⚡ **On play:** Each player who hasn't played a card yet this lap pays you 2 dragons or folds. |
 | **The World** | ◆ **Ongoing:** If you win the prestige outright (not a split), each other player still in pays you dragons equal to the cry. |
 | **The Herald** | ◆ **Ongoing:** If Temperance is also in play, no effect. Otherwise, the value of the cry is 9 (the cry card's rank at the prestige is unaffected). |
 | **The Beggar** | ⚡ **On play:** If your tableau holds the lowest face-up card in any tableau, cries included (ties count), take 5 dragons from the pot. Otherwise, take 1. |
