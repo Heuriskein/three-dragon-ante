@@ -6,10 +6,11 @@
 
 ## Exploits
 
-- [ ] **1. Folding on your own payment powers.** 3.5 lets you fold whenever "a power makes you pay", including your own Emperor, Assassin or Mercenary. A Usurer holder can take the cry, then play The Emperor and fold to owe nothing, which breaks the brooding trap in NOTES.md. With The Pilgrim, the same trick earns the cry.
+- [x] **1. Folding on your own payment powers.** *Fixed: 3.5, section 4 Payments, Rulings.* 3.5 lets you fold whenever "a power makes you pay", including your own Emperor, Assassin or Mercenary. A Usurer holder can take the cry, then play The Emperor and fold to owe nothing, which breaks the brooding trap in NOTES.md. With The Pilgrim, the same trick earns the cry.
   *Suggested fix:* only another player's power gives you the chance to fold.
-- [ ] **2. The Assassin folding instead of paying.** Same loophole as 1. Does the target still fold? Fixed by the same rule.
+- [x] **2. The Assassin folding instead of paying.** Same loophole as 1. Does the target still fold? *Fixed: you can't fold to your own power. If you can't pay the full price, the power has no effect (section 4).*
 - [ ] **3. Dumping The Usurer.** Its debt is ongoing, so it moves with the card. The Thief, Wizard or Magician can push it onto an opponent. Decide whether that's intended. If it is, mention it in NOTES.md.
+  *Current behaviour now written up in Rulings and NOTES.md. Still to decide: keep it, or make the debt stay with whoever played the card.*
 
 ## Real ambiguities
 

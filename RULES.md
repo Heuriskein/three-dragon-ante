@@ -83,7 +83,9 @@ The cry limits each single bet or raise, but there is **no limit on the number o
 **You may fold only when you are required to put dragons into the pot or pay another player.** That happens:
 - when you have to pay the ante, including the ante on your own cry;
 - during betting, when there is a bet you would have to call;
-- when a power makes you pay, as The Moneylender, The Highwayman and The Emperor do.
+- when another player's power makes you pay, as The Moneylender, The Highwayman and The Emperor do.
+
+Your own powers never let you fold. You can't fold to pay for The Emperor you played, or fold instead of paying for your own Assassin or Mercenary.
 
 You may never fold when you could brood instead. You may also never fold once the prestige has begun: **payments due at the prestige (The Usurer, The World) must be made**.
 
@@ -135,7 +137,8 @@ Every power is one of three kinds. The kind is printed on the card.
   - Powers that check rank skip them, because the rank is unknown: The Tower, The Judge, The Executioner, The Knight and The Beggar.
   - Powers that pick a card can pick a face-down card blind. This includes The Thief, The Mercenary and The Magician, and The Wizard's tableau swap moves them along.
   - A discarded face-down card goes face up to the discard pile.
-- **Payments:** if a power makes you pay more than you have, pay everything you have. Before the prestige, you may fold instead of paying (3.5).
+- **Payments:** if a power makes you pay more than you have, pay everything you have. Before the prestige, you may fold instead of paying another player's power (3.5).
+- **Paying for your own power:** The Assassin and The Mercenary make you pay another player as the price of their power. If you can't pay the full amount, pay nothing, and the power has no effect.
 - **Taking from the pot:** if a power takes more than the pot holds, take what's there. The Tax Collector is the exception.
 - **Hand size:** every power that gives you a card also takes one away, so you never hold more cards than you started with. The Juggler and The Jailer change *when* you play. If The Jailer leaves you holding a card when the round ends, it goes into your tableau at the prestige (3.6).
 - **Rule changes can't be blocked.** These are The Hanged Man, The Herald, Temperance and the extra betting round from The King. Neither can players' changes to their own cards' ranks, such as The Lovers and The Prince.
@@ -263,4 +266,6 @@ Cards marked ✦ are the original designs.
 - **Nothing to remember:** a skipped on-play power is simply over. Whether an ongoing power works can always be read from the table: the card must be face up, in a tableau, and outside the nest. Cards turned face up at the prestige don't count: they never have powers.
 - **The Herald and Temperance change the cry for betting and for powers.** They don't change the cry card's rank at the prestige, or an ante already paid.
 - **The Usurer and The World** make payments at the prestige, so the player who owes them can't fold to escape (3.5).
+- **The Usurer's debt goes with the card.** Its payment is part of its ongoing power, so it works for whoever's tableau it is in. If The Thief, The Wizard or The Magician moves The Usurer into another tableau, the new owner owes the payment at the prestige. The dragons taken when it was played stay with the player who played it. If The Usurer is discarded, nobody owes anything.
+- **Your own powers don't let you fold** (3.5). A player holding The Usurer can't escape it by playing The Emperor and folding to their own payment, and a player holding The Pilgrim can't collect from it that way.
 - **The Mirror against powers that hit everyone** (The Tower, The Moon, The Emperor): these powers don't target anyone, so The Mirror can't redirect them.

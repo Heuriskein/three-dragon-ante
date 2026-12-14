@@ -19,6 +19,8 @@ In practice, the betting round after the second lap is usually the last one that
 - If you're winning and a losing player has The Usurer, **brood**. With no bet, they can't fold, and they have to pay you twice the cry.
 - If you hold The World and you're winning, **brood**. The losers can't fold, so each of them has to pay you the cry.
 - Betting gives every losing player a way out. Only bet if you want them gone, or if you're the one trying to escape.
+- Another player's Moneylender, Highwayman or Emperor also gives a Usurer holder a chance to fold. Your own doesn't: you can't fold to your own powers.
+- **Passing the debt.** The Usurer's debt belongs to whoever has the card at the prestige. Take the cry with it, then use The Thief, The Wizard or The Magician to move it into a losing player's tableau. They now owe the winner, and you keep what you took.
 
 ## The Best Possible Opening Hand
 
