@@ -169,7 +169,7 @@ Cards marked ✦ are the original designs.
 | **The Tower** | ⚡ **On play:** Discard every card of rank 11 or higher from every tableau, your own included. |
 | **The Magician** | ⚡ **On play:** Target any two cards in play and swap them. They may be in any tableaus, including the same one. Neither card activates its on-play power. |
 | **The Devil** | ⚡ **On play:** Target another player and put The Devil into their tableau. They may fold now. ◆ **Ongoing:** You can't choose to fold and you don't take part in betting. Instead, at the start of each betting round, pay dragons equal to the cry into the pot. |
-| **The Mercenary** | ⚡ **On play:** Target another player and a card in their tableau. Pay them 5 dragons and put that card into your tableau. It doesn't activate its on-play power. |
+| **The Mercenary** | ⚡ **On play:** Target a card in another player's tableau. Pay its owner 5 dragons and put the card into your tableau. It doesn't activate its on-play power. |
 | **The Witch** | ⚡ **On play:** Target another player. Look at their hand and discard one card from it. They draw a replacement from the deck. |
 
 ### Rank 6: six cards
