@@ -196,7 +196,7 @@ Cards marked ✦ are the original designs.
 ### Rank 8: six cards
 | Name | Power |
 |---|---|
-| **The Armorer** | ◆ **Ongoing:** Other players' powers can't discard, swap, steal or move cards in your tableau, and cards that would evaluate rank for one of these effects ignore your tableau. |
+| **The Armorer** | ◆ **Ongoing:** During other players' on-play powers, cards in your tableau are ignored by anything that would discard or move them. |
 | **The Emperor** | ⚡ **On play:** Every player still in, you included, adds dragons equal to the cry to the pot. |
 | **The Spy** | ⚡ **On play:** Target another player and look at their hand. |
 | **The Usurer** | ⚡ **On play:** Take dragons from the pot equal to the cry. ◆ **Ongoing:** If you don't win the prestige outright (a split counts as losing), pay twice the cry into the pot before it is awarded. If you fold before the prestige, you owe nothing. |
