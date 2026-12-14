@@ -9,12 +9,12 @@
 - [x] **1. Folding on your own payment powers.** *Fixed: 3.5, section 4 Payments, Rulings.* 3.5 lets you fold whenever "a power makes you pay", including your own Emperor, Assassin or Mercenary. A Usurer holder can take the cry, then play The Emperor and fold to owe nothing, which breaks the brooding trap in NOTES.md. With The Pilgrim, the same trick earns the cry.
   *Suggested fix:* only another player's power gives you the chance to fold.
 - [x] **2. The Assassin folding instead of paying.** Same loophole as 1. Does the target still fold? *Fixed: you can't fold to your own power. If you can't pay the full price, the power has no effect (section 4).*
-- [ ] **3. Dumping The Usurer.** Its debt is ongoing, so it moves with the card. The Thief, Wizard or Magician can push it onto an opponent. Decide whether that's intended. If it is, mention it in NOTES.md.
+- [x] **3. Dumping The Usurer.** *Decided: the debt goes with the card. It's a rare combo.* Its debt is ongoing, so it moves with the card. The Thief, Wizard or Magician can push it onto an opponent. Decide whether that's intended. If it is, mention it in NOTES.md.
   *Current behaviour now written up in Rulings and NOTES.md. Still to decide: keep it, or make the debt stay with whoever played the card.*
 
 ## Real ambiguities
 
-- [ ] **4. Elimination timing (3.7).** "Cannot pay the ante at the start of a round", but the ante is set by the cry, after the deal. Does a roar knock out everyone with fewer than 13 dragons, or can they fold? Also: what about a player who can't afford the 3-dragon payments for passing the arrow?
+- [x] **4. Elimination timing (3.7).** *Dropped: players can keep buying in.* "Cannot pay the ante at the start of a round", but the ante is set by the cry, after the deal. Does a roar knock out everyone with fewer than 13 dragons, or can they fold? Also: what about a player who can't afford the 3-dragon payments for passing the arrow?
 - [ ] **5. Split pots.** If the pot is split, does The Usurer's owner pay? Which winner gets the money? Does The World pay out to a winner who only tied?
 - [ ] **6. Side pots.** Which pot do The Miser, Bard, Usurer, King, Pilgrim, Beggar and Tax Collector take from?
 - [ ] **7. Replaying on-play cards.** The Merchant can return The Moneylender (for example) to your hand to be played again. That conflicts with "it never triggers again" in section 4.
