@@ -190,7 +190,7 @@ Cards marked ✦ are the original designs.
 | ✦ **The Thief** | ⚡ | Swap this card with a card in another player's tableau. |
 | **The Judge** | ⚡ | Name a rank. Discard every card of that rank from every tableau, except The Judge. |
 | **The Knight** | ⚡ | Challenge another player. Compare your highest card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. If either of you has no cards outside the nest, no effect. |
-| **The Jailer** | ⚡ | Choose another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn, one after the other. Both activate. |
+| **The Jailer** | ⚡ | Choose another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn this round, one after the other. Both activate. If they have no next turn, the extra card goes in face down at the prestige (3.6). |
 | **The Mirror** | ↺ | When a power targets you or a card in your tableau, you may turn The Mirror sideways and choose a new target for that power. The new target must be one the power could legally target. |
 | **The Moon** | ⚡ | Every player with cards in hand passes one card from their hand to the next player on their left who also has cards in hand. |
 
@@ -198,11 +198,11 @@ Cards marked ✦ are the original designs.
 | Name | Kind | Power |
 |---|---|---|
 | **The Lovers** | ◆ | If another rank-7 card is in your tableau at the prestige, The Lovers counts as rank 13. |
-| **The Juggler** | ⚡ | Immediately play another card from your hand. It activates. You skip your next turn. If you have no cards in hand, no effect. |
+| **The Juggler** | ⚡ | Immediately play another card from your hand. It activates. You skip your next turn this round. If you have no cards in hand, no effect. |
 | **The Hermit** | ◆ | While The Hermit is in your tableau, every card you play is played face down (see 4, Face-down cards). The Hermit itself is played face up. |
 | **The Merchant** | ⚡ | Swap a card in your hand with a card in your tableau, other than The Merchant. The card you put into play doesn't activate its on-play power. If you have no cards in hand, no effect. |
 | **The Star** | ⚡ | Look at the top three cards of the deck. You may swap one card from your hand with one of them. Put the three back in any order. If you have no cards in hand, no effect. |
-| **The Sorcerer** | ⚡ | Choose another player. The next card they play doesn't activate its on-play power. |
+| **The Sorcerer** | ⚡ | Choose another player. The next card they play this round doesn't activate its on-play power. |
 | **The Wheel of Fortune** | ⚡ | Choose two other players with the same number of cards in hand. They swap hands. |
 
 ### Rank 8: six cards
@@ -268,7 +268,7 @@ Cards marked ✦ are the original designs.
   - The Necromancer, played late, can raise a discarded Hanged Man into play. That counts as putting it into play, not playing it, so you show nothing and don't fold.
   - The Merchant puts it into play without its on-play power, which means without the reveal. The same goes for a Hanged Man played by a player under The Sorcerer.
   - Under The Hermit it is played face down, so it never has any power, not even at the prestige.
-- **Nothing to remember:** a skipped on-play power is simply over. Whether an ongoing power works can always be read from the table: the card must be face up, in a tableau, and outside the nest. Cards turned face up at the prestige don't count: they never have powers.
+- **Nothing to remember:** a skipped on-play power is simply over. Whether an ongoing power works can always be read from the table: the card must be face up, in a tableau, and outside the nest. Cards turned face up at the prestige don't count: they never have powers. The only things to remember are the delayed effects of The Sorcerer, The Juggler and The Jailer, and those all end with the round.
 - **The Herald and Temperance change the cry for betting and for powers.** They don't change the cry card's rank at the prestige, or an ante already paid.
 - **The Usurer and The World** make payments at the prestige, so the player who owes them can't fold to escape (3.5).
 - **The Usurer's debt goes with the card.** Its payment is part of its ongoing power, so it works for whoever's tableau it is in. If The Thief, The Wizard or The Magician moves The Usurer into another tableau, the new owner owes the payment at the prestige. The dragons taken when it was played stay with the player who played it. If The Usurer is discarded, nobody owes anything.
