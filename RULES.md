@@ -120,8 +120,8 @@ Every power is one of three kinds. Each power on a card starts with its kind.
 
 | Kind | When it works |
 |---|---|
-| ⚡ **On play** | Once, when the card is played from your hand into your tableau (not as the cry). Moving between tableaus never triggers it again. But cards have no memory: a card that goes back to a hand (for example, with The Merchant) triggers again when it is next played. |
-| ◆ **Ongoing** | Whenever the card is face up in a tableau, outside the nest. (A face-down card revealed at the prestige never has a power.) It works for whoever's tableau the card is in, and stops as soon as the card leaves. Nobody has to remember anything: look at the table. |
+| ⚡ **On play** | Once, when the card is played from your hand into your tableau (not as the cry). A card that goes back to a hand triggers again when it is next played. |
+| ◆ **Ongoing** | Whenever the card is face up in a tableau, outside the nest. It works for whoever's tableau the card is in, and stops as soon as the card leaves. |
 | ↺ **Reaction** | Like ongoing, but used once. To use it, turn the card sideways. A sideways card can't react again, but it still counts at the prestige. |
 
 - **Targeting:** a power **targets** a player or a card when it makes its user pick that specific player or card. Powers that hit everyone, or that name a rank, don't target.
@@ -129,22 +129,9 @@ Every power is one of three kinds. Each power on a card starts with its kind.
 - **Order:** an on-play power resolves fully before the next player acts. If several players want to react to the same power, go left from the player who played it. A cancelled power can't also be redirected.
 - **"Another player"** always means a player who is still in.
 - **Discarded** cards go face up to the top of the discard pile.
-- **Swapped cards trade places.** A card moved into another tableau doesn't trigger its on-play power, but its ongoing power works in its new place. A moved card keeps its facing: a sideways card stays sideways, and a face-down card stays face down.
-- **Re-entering play:** a card that enters play from a hand or the discard pile always enters upright (not sideways), so a used reaction is ready again.
-- **Face-down cards** (from The Hermit):
-  - They have no powers, not even after they are revealed at the prestige.
-  - Their owner may look at them at any time.
-  - Powers that check rank skip them, because the rank is unknown: The Tower, The Judge, The Executioner, The Knight and The Beggar.
-  - Powers that pick a card can pick a face-down card blind. This includes The Thief, The Mercenary and The Magician, and The Wizard's tableau swap moves them along.
-  - A discarded face-down card goes face up to the discard pile.
-- **Payments:** before the prestige, you may fold instead of paying for another player's power (3.5).
-- **Taking from the pot:** if a power takes more than the pot holds, take what's there. The Tax Collector is the exception.
-- **Hand size:** every power that gives you a card also takes one away, so you never hold more cards than you started with. The Juggler and The Jailer change *when* you play. If The Jailer leaves you holding a card when the round ends, it goes into your tableau at the prestige (3.6).
-- **Delayed effects:** The Sorcerer, The Juggler and The Jailer are the only powers whose effects you have to remember. They all end with the round.
-- **Rule changes can't be blocked.** These are The Hanged Man, The Herald, Temperance and the extra betting round from The King. Neither can players' changes to their own cards' ranks, such as The Lovers and The Prince, or The Champion's tie rule.
-- **Protection from The Priestess** stops every other player's power that would affect you or any of your cards, in hand or in play, except The Priestess herself. That includes making you pay, fold or skip a turn (The Jailer), cancelling your next power (The Sorcerer), and putting a card into your tableau (The Devil). Powers that hit everyone skip you. With The Moon, you neither pass nor receive a card: the passing goes straight past you. Rule changes still apply to you (see above).
-- **Protection from The Armorer** is a smaller version of The Priestess's. It only stops other players' powers that would discard, swap, steal or move cards in your tableau. Your hand isn't protected, you can still be made to pay or fold, and other players can still put cards into your tableau (such as The Devil). Powers that hit everyone, such as The Tower, skip your tableau.
-- **The Priestess doesn't protect herself.** She can be discarded, stolen, swapped or moved like any other card. When a power picks a card by rank, ignore protected cards. For example, The Executioner discards your highest *unprotected* card, which is often The Priestess. A stolen Priestess protects her new owner.
+- **Moved cards keep their facing:** a sideways card stays sideways, and a face-down card stays face down. A card that enters play from a hand or the discard pile always enters upright.
+- **Taking from the pot:** if a power takes more than the pot holds, take what's there.
+- **Face-down cards** (from The Hermit) have no powers, even once revealed at the prestige. Their owner may look at them at any time. Powers that check rank skip them; powers that pick a card can pick one blind.
 
 ## 5. The Cards
 
@@ -153,7 +140,7 @@ Cards marked ✦ are the original designs.
 ### Rank 1: one card
 | Name | Power |
 |---|---|
-| ✦ **The Priestess** | ◆ **Ongoing:** No other player's powers can affect you or your cards, except The Priestess herself (see 4). |
+| ✦ **The Priestess** | ◆ **Ongoing:** Other players' powers can't affect you or your other cards, and powers that would evaluate rank ignore them. Changes to the rules still apply to you. |
 
 ### Rank 2: two cards
 | Name | Power |
@@ -209,7 +196,7 @@ Cards marked ✦ are the original designs.
 ### Rank 8: six cards
 | Name | Power |
 |---|---|
-| **The Armorer** | ◆ **Ongoing:** No other player can discard, swap, steal or move cards in your tableau. |
+| **The Armorer** | ◆ **Ongoing:** Other players' powers can't discard, swap, steal or move cards in your tableau, and powers that would evaluate rank for one of these effects ignore your cards. |
 | **The Emperor** | ⚡ **On play:** Every player still in, you included, adds dragons equal to the cry to the pot. |
 | **The Spy** | ⚡ **On play:** Look at another player's hand. |
 | **The Usurer** | ⚡ **On play:** Take dragons from the pot equal to the cry. ◆ **Ongoing:** If you don't win the prestige outright (a split counts as losing), pay twice the cry into the pot before it is awarded. If you fold before the prestige, you owe nothing. |
