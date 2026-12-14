@@ -22,16 +22,6 @@ In practice, the betting round after the second lap is usually the last one that
 - Another player's Moneylender, Highwayman or Emperor also gives a Usurer holder a chance to fold. Your own doesn't: you can't fold to your own powers.
 - **Passing the debt.** The Usurer's debt belongs to whoever has the card at the prestige. Take the cry with it, then use The Thief, The Wizard or The Magician to move it into a losing player's tableau. They now owe the winner, and you keep what you took.
 
-## Playing The Hanged Man Late
-
-Playing The Hanged Man as your last card makes you fold, which discards it before the reversal starts. So it normally has to be played in the first or second lap, which gives the table time to answer it. Ways to get it out later:
-
-- **Cry with it.** It has no power in the nest, so you don't fold, but you don't get the reversal either. It just sets a 3-dragon ante.
-- **The Jailer** gives you two plays in the third lap. Play The Hanged Man first, while you still hold a card.
-- **The Necromancer**, played late, can raise a discarded Hanged Man. Its on-play power doesn't activate, so you show nothing and don't fold.
-- **The Merchant** swaps it into play without its on-play power, so you skip the reveal and the fold. The same happens if another player's Sorcerer hits you before you play it.
-- **The Hermit** doesn't help: under it, The Hanged Man goes in face down and never has a power.
-
 ## The Best Possible Opening Hand
 
 ### The Priestess, The Dragon and The King (1, 13, 12)
@@ -55,6 +45,6 @@ Playing The Hanged Man as your last card makes you fold, which discards it befor
 
 **Odds:** any one player is dealt this exact hand about once in **18,424 deals**.
 
-**Why not The Priestess, The Hanged Man and a third card?** Play The Priestess in lap 1 and The Hanged Man in lap 2, and only you hold a 1 under the reversal. But a single blow breaks it. A Thief, Mercenary or Magician that takes The Priestess hands the thief the only 1, under your own reversal. Once The Priestess is discarded, your lowest card is a 3 at best. That loses to either 2, and The Hanged Man itself is now unprotected. Opponents hold at least one card that can take or discard The Priestess in 65% (3 players) to 90% (5 players) of deals.
+**Why not The Priestess, The Hanged Man and a third card?** Play The Priestess early and The Hanged Man later, and only you hold a 1 under the reversal. But a single blow breaks it. A Thief, Mercenary or Magician that takes The Priestess hands the thief the only 1, under your own reversal. Once The Priestess is discarded, your lowest card is a 3 at best. That loses to either 2, and The Hanged Man itself is now unprotected. Opponents hold at least one card that can take or discard The Priestess in 65% (3 players) to 90% (5 players) of deals.
 
-> **Honourable mention, the hustler's hand: The Hanged Man, The Fool and The Assassin (3, 2, 2).** You hold both 2s, so while The Hanged Man is in play, only one card in the deck can beat your lowest card: The Priestess, the only 1. Your shown hand tells her owner exactly when to stay in. The catch is timing. Playing The Hanged Man shows your hand, and it has to be played by the second lap. Playing it in the second lap, after a lap of high cards and raises, gives the table only one lap to answer. You need The Hanged Man to survive that lap. Everyone has now seen your two 2s and knows exactly what to aim at. The Executioner or The Knight can discard The Hanged Man, which is your highest card, and The Judge can name 2. Hold The Assassin back for the third lap: you can use it on whoever might hold the answer. It is a gamble, but it is the hand most likely to win a *big* pot.
+> **Honourable mention, the hustler's hand: The Hanged Man, The Fool and The Assassin (3, 2, 2).** You hold both 2s, so while The Hanged Man is in play, only one card in the deck can beat your lowest card: The Priestess, the only 1. Play the two 2s first and The Hanged Man last, and the table gets no lap to answer the reversal. The catch is that your 2s sit face up for two laps, so an attentive table may see it coming. Use The Assassin early, on whoever looks most likely to hold The Priestess. It is a gamble, but it is the hand most likely to win a *big* pot.

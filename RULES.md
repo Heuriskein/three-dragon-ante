@@ -152,7 +152,7 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | ✦ **The Miser** | ⚡ **On play:** Immediately take half the pot (rounded down) and fold. |
-| **The Hanged Man** | ⚡ **On play:** Show your hand to the table. If you have no cards left in hand, fold. ◆ **Ongoing:** The prestige is turned upside down: the **lowest** cards win. Compare lowest first, then second-lowest, and so on. |
+| **The Hanged Man** | ◆ **Ongoing:** The prestige is turned upside down: the **lowest** cards win. Compare lowest first, then second-lowest, and so on. |
 | **The Moneylender** | ⚡ **On play:** Each other player pays you dragons equal to the cry. |
 
 ### Rank 4: four cards
