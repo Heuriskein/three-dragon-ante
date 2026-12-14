@@ -28,9 +28,9 @@
 
 ## Smaller points
 
-- [ ] **14. The Queen against The Executioner and The Knight.** By the targeting definition, these target a player, not a card, so The Queen can't cancel them. Check that's intended.
+- [x] **14. The Queen against The Executioner and The Knight.** *Decided: intended. The Queen protects cards, not people.* By the targeting definition, these target a player, not a card, so The Queen can't cancel them. Check that's intended.
 - [ ] **15. Mirror chains.** Which target does The Mirror redirect when a power has two (The Magician, The Mercenary)? Can The Queen cancel a power after The Mirror redirects it? Note that The Mirror can never send a power back at its caster, because "another player" excludes the caster.
 - [ ] **16. Wording.**
-  - The Highwayman: does a player The Jailer made skip their turn count as "hasn't played yet"?
+  - ~~The Highwayman: does a skipped player count as "hasn't played yet"?~~ *Decided: yes, they pay (Rulings).*
   - The Burglar and The Witch: what happens if the target's hand is empty? Can The Burglar give back the card it just took?
   - The rank table's "Copies" row suggests duplicate cards, but every card is unique. Rename it "Cards".
