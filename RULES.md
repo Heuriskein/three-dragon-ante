@@ -125,6 +125,7 @@ Every power is one of three kinds. The kind is printed on the card.
 | ↺ **Reaction** | Like ongoing, but used once. To use it, turn the card sideways. A sideways card can't react again, but it still counts at the prestige. |
 
 - **Targeting:** a power **targets** a player or a card when it makes its user pick that specific player or card. Powers that hit everyone, or that name a rank, don't target.
+- **Valid targets:** a target is valid only if all of the power can happen to it. If any part would be prevented (for example by The Priestess, The Armorer, the nest or an empty hand), choose another target. Parts that begin with "if" or "may" don't count, because they are allowed not to happen. If there is no valid target, the power has no effect.
 - **Order:** an on-play power resolves fully before the next player acts. If several players want to react to the same power, go left from the player who played it. A cancelled power can't also be redirected.
 - **"Another player"** always means a player who is still in.
 - **Discarded** cards go face up to the top of the discard pile.
@@ -139,8 +140,8 @@ Every power is one of three kinds. The kind is printed on the card.
 - **Payments:** before the prestige, you may fold instead of paying for another player's power (3.5).
 - **Taking from the pot:** if a power takes more than the pot holds, take what's there. The Tax Collector is the exception.
 - **Hand size:** every power that gives you a card also takes one away, so you never hold more cards than you started with. The Juggler and The Jailer change *when* you play. If The Jailer leaves you holding a card when the round ends, it goes into your tableau at the prestige (3.6).
-- **Rule changes can't be blocked.** These are The Hanged Man, The Herald, Temperance and the extra betting round from The King. Neither can players' changes to their own cards' ranks, such as The Lovers and The Prince.
-- **Protection from The Priestess** stops other players' powers that would take, move, swap, discard, look at or change your cards, put a card into your tableau, or make you pay or fold. This includes powers that hit everyone, such as The Tower or The Moon: those powers simply skip you.
+- **Rule changes can't be blocked.** These are The Hanged Man, The Herald, Temperance and the extra betting round from The King. Neither can players' changes to their own cards' ranks, such as The Lovers and The Prince, or The Champion's tie rule.
+- **Protection from The Priestess** stops every other player's power that would affect you or any of your cards, in hand or in play, except The Priestess herself. That includes making you pay, fold or skip a turn (The Jailer), cancelling your next power (The Sorcerer), and putting a card into your tableau (The Devil). Powers that hit everyone skip you. With The Moon, you neither pass nor receive a card: the passing goes straight past you. Rule changes still apply to you (see above).
 - **Protection from The Armorer** is a smaller version of The Priestess's. It only stops other players' powers that would discard, swap, steal or move cards in your tableau. Your hand isn't protected, you can still be made to pay or fold, and other players can still put cards into your tableau (such as The Devil). Powers that hit everyone, such as The Tower, skip your tableau.
 - **The Priestess doesn't protect herself.** She can be discarded, stolen, swapped or moved like any other card. When a power picks a card by rank, ignore protected cards. For example, The Executioner discards your highest *unprotected* card, which is often The Priestess. A stolen Priestess protects her new owner.
 
@@ -151,7 +152,7 @@ Cards marked ✦ are the original designs.
 ### Rank 1: one card
 | Name | Kind | Power |
 |---|---|---|
-| ✦ **The Priestess** | ◆ | No other player's cards can affect you, or any card in your tableau except The Priestess herself. |
+| ✦ **The Priestess** | ◆ | No other player's powers can affect you or your cards, except The Priestess herself (see 4). |
 
 ### Rank 2: two cards
 | Name | Kind | Power |
