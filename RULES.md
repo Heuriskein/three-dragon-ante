@@ -85,7 +85,7 @@ The cry limits each single bet or raise, but there is **no limit on the number o
 - during betting, when there is a bet you would have to call;
 - when a power makes you pay, as The Moneylender, The Highwayman and The Emperor do.
 
-You may never fold when you could brood instead. You may also never fold once the prestige has begun: **payments due at the prestige must be made**.
+You may never fold when you could brood instead. You may also never fold once the prestige has begun: **payments due at the prestige (The Usurer, The World) must be made**.
 
 You also fold whenever a power says you do.
 

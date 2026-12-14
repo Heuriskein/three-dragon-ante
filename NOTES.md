@@ -14,6 +14,12 @@ In most rounds the final betting round has no hidden information. Every card is 
 
 In practice, the betting round after the second lap is usually the last one that matters.
 
+**The exception: The Usurer and The World.** Payments due at the prestige can't be escaped by folding then, so the only way out is to fold before it. During betting you can only fold when there is a bet to call, which makes brooding a weapon:
+
+- If you're winning and a losing player has The Usurer, **brood**. With no bet, they can't fold, and they have to pay you twice the cry.
+- If you hold The World and you're winning, **brood**. The losers can't fold, so each of them has to pay you the cry.
+- Betting gives every losing player a way out. Only bet if you want them gone, or if you're the one trying to escape.
+
 ## The Best Possible Opening Hand
 
 ### The Priestess, The Dragon and The King (1, 13, 12)
