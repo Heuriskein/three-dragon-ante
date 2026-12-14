@@ -22,7 +22,9 @@
 | **Round** | One deal: from dealing the cards to awarding the pot. |
 | **Lap** | One trip around the table, in which each player still in plays one card. A round has three laps. |
 | **Tableau** | The cards a player has in play, face up in front of them. A player's cry is part of their tableau. |
-| **The cry** | The first card played in the round. It sits apart from all other cards (see 4.2). "The cry" also means the number on it: "dragons equal to the cry" means that many dragons. |
+| **Holding the arrow** | Deciding whether to cry. A player who declines **passes the arrow** to their left (see 3.2). |
+| **The cry** | The first card played in the round. It sits in the nest, apart from all other cards. "The cry" also means the number on it: "dragons equal to the cry" means that many dragons. |
+| **The nest** | The spot for the cry, in front of the crier and closer to the centre of the table than the rest of their tableau. A card in the nest has no power and can't be affected by powers (see 3.2). |
 | **The crier** | The player who made the cry. The crier leads every lap and every betting round. |
 | **The ante** | Dragons every player pays into the pot at the start of a round. It equals the cry. |
 | **Roar** | Crying with The Dragon (13). |
@@ -30,24 +32,18 @@
 | **Discard pile** | The face-up pile of cards removed from tableaus during the round. |
 | **Still in** | Has not folded this round. |
 
-## 3. Setup
+## 3. Playing a Round
 
-1. Shuffle all 49 cards together.
-2. Each player takes their stake of dragons.
-3. Choose a first dealer at random. The deal moves one seat to the left each round.
+### 3.1 The deal
+Choose the first dealer at random. After that, the deal moves one seat to the left each round.
 
-## 4. Playing a Round
+At the start of every round, the dealer shuffles all 49 cards together and deals each player **three cards**. The rest of the deck is placed face down in the middle; some powers draw from it.
 
-### 4.1 The deal
-The dealer deals each player **three cards**. The rest of the deck is placed face down in the middle; some powers draw from it.
-
-**You must play all three of your cards before the round ends, or you fold.**
-
-### 4.2 The cry
-1. The player to the dealer's left is offered the cry.
-2. They either **cry** or **pass the cry** to their left. To cry, they play any card from their hand. A player who passes pays **3 dragons to every other player**.
-3. If every player passes and the cry comes back to the first player offered it, all hands are thrown in and the same dealer deals again. (Every player has then paid and been paid the same amount, so the passing payments cancel out.)
-4. The cry goes **in the cry spot**: in front of the crier, closer to the centre of the table than the rest of their tableau, so everyone can tell it apart from the other cards. While a card is in the cry spot:
+### 3.2 The cry
+1. The player to the dealer's left starts **holding the arrow**. Whoever holds the arrow is deciding whether to cry.
+2. They either **cry** or **pass the arrow** to their left. To cry, they play any card from their hand. A player who passes the arrow pays **3 dragons to every other player**.
+3. If every player passes and the arrow comes back to the first player who held it, all hands are thrown in and the same dealer shuffles and deals again. (Every player has then paid and been paid the same amount, so the passing payments cancel out.)
+4. The cry goes **in the nest**: in front of the crier, closer to the centre of the table than the rest of their tableau, so everyone can tell it apart from the other cards. While a card is in the nest:
    - **it has no power at all**, not even an ongoing one;
    - **no power can affect it**: it can't be targeted, discarded, swapped, moved or copied, and it stays put when tableaus are swapped;
    - it **still counts at the prestige** for whoever owns it.
@@ -57,24 +53,24 @@ The dealer deals each player **three cards**. The rest of the deck is placed fac
 6. The crier counts as having played their card for the first lap.
 7. If the crier folds, leave the cry where it is. It still sets the cry for the round, but it no longer belongs to anyone. The next player to the crier's left who is still in leads from then on.
 
-*Crying with The Dragon is called a **roar**. The Dragon is completely safe in the cry spot. But every other player now knows they can't win, and each of them can fold instead of paying the ante. That usually leaves the roarer winning a pot that holds only their own 13 dragons. It is widely considered a terrible play.*
+*Crying with The Dragon is called a **roar**. The Dragon is completely safe in the nest, and nothing outranks it. The main way to beat a roar is The Hanged Man, which turns the prestige upside down and makes The Dragon the roarer's worst card. (The Lovers and The Prince can count as 13, but that only ties The Dragon, and the tie is decided by the next cards.) So every other player has to decide whether a 13-dragon ante is worth it. Anyone who calls a roar either holds The Hanged Man and expects to win a very expensive round, is bluffing that they hold it, or is a fool. Most players fold, which usually leaves the roarer winning a pot that holds only their own 13 dragons. It is widely considered a terrible play.*
 
-### 4.3 The laps
+### 3.3 The laps
 The round has **three laps**, and the crier leads each one.
 
 - **First lap:** the crier has already played (the cry). Going left, each other player still in plays one card from their hand into their tableau and resolves its power.
 - **Second and third laps:** starting with the crier and going left, each player still in plays one card and resolves its power.
 
-After each lap there is a **betting round** (4.4). That makes three betting rounds per round, plus any The King adds.
+After each lap there is a **betting round** (3.4). There is no betting round between the ante and the first lap. That makes three betting rounds per round, plus any The King adds.
 
-### 4.4 Betting
+### 3.4 Betting
 A betting round begins with the crier, or with the next player to the crier's left who is still in, and goes left. On your turn you may:
 
 - **Check:** bet nothing, if no one has bet yet this betting round.
 - **Bet:** put in any amount from 1 dragon up to the cry, if no one has bet yet.
 - **Call:** match the current bet.
 - **Raise:** match the current bet, then add up to the cry more.
-- **Fold:** drop out of the round (see 4.5).
+- **Fold:** drop out of the round (see 3.5).
 
 The cry limits each single bet or raise, but there is **no limit on the number of raises**. Betting continues until every player still in has either called the last bet or raise or folded.
 
@@ -84,7 +80,7 @@ The cry limits each single bet or raise, but there is **no limit on the number o
 - Driving a player out of the game with a bet they cannot cover is bad form.
 - Taking back a raise so that a player can stay in is generally allowed. Some players do it as a bluff.
 
-### 4.5 Folding
+### 3.5 Folding
 **You may fold only when you are required to put dragons into the pot or pay another player.** That happens:
 - when you have to pay the ante, including the ante on your own cry;
 - during betting, when there is a bet you would have to call;
@@ -92,36 +88,40 @@ The cry limits each single bet or raise, but there is **no limit on the number o
 
 You may never fold when you could check instead. You may also never fold once the prestige has begun: **payments due at the prestige must be made**.
 
-You also fold whenever a power says you do, or if you still hold cards when the round ends.
+You also fold whenever a power says you do.
 
 When you fold:
-- your tableau goes face up to the discard pile, except for a cry, which stays in its spot (4.2);
+- your tableau goes face up to the discard pile, except for a cry, which stays in the nest (3.2);
 - your hand goes face down to the bottom of the deck;
 - everything you have put into the pot stays there.
 
 If only one player is still in, they win the pot at once and the round ends.
 
-### 4.6 The prestige
-After the third betting round, every player still in reveals any face-down cards. These count only for their rank: their powers don't switch on when they are revealed. Then players compare tableaus, cries included:
+### 3.6 The prestige
+After the third betting round, a player who still holds a card (for example, because The Jailer made them skip their turn in the third lap) puts it face down into their tableau.
+
+Then every player still in reveals any face-down cards. These count only for their rank: they have no power at all, even once revealed.
+
+Then players compare tableaus, cries included:
 
 1. Compare each player's **highest-ranked** card. The highest wins.
 2. If there is a tie, compare the tied players' **second-highest** cards, then their **third**, and so on.
 3. A player who runs out of cards to compare loses the tie. This can happen when powers have removed some of their cards.
 4. If players are still tied after every card, they **split the pot**. Any odd dragons stay in the pot for the next round.
 
-The winner takes the pot, and anyone who owes a payment at the prestige makes it. Then collect all the cards, shuffle the full deck, pass the deal left, and start the next round.
+The winner takes the pot, and anyone who owes a payment at the prestige makes it. Then collect all the cards, pass the deal left, and start the next round.
 
-### 4.7 Winning the game
+### 3.7 Winning the game
 A player who cannot pay the ante at the start of a round is out of the game. The last player left with dragons wins. For a shorter game, agree on a number of rounds or a time limit beforehand; when it runs out, the player with the most dragons wins.
 
-## 5. How Powers Work
+## 4. How Powers Work
 
 Every power is one of three kinds. The kind is printed on the card.
 
 | Kind | When it works |
 |---|---|
 | ⚡ **On play** | Once, when the card is played from your hand into your tableau (not as the cry). It never triggers again, even if the card moves later. |
-| ◆ **Ongoing** | Whenever the card is face up in a tableau, outside the cry spot. It works for whoever's tableau the card is in, and stops as soon as the card leaves. Nobody has to remember anything: look at the table. |
+| ◆ **Ongoing** | Whenever the card is face up in a tableau, outside the nest. (A face-down card revealed at the prestige never has a power.) It works for whoever's tableau the card is in, and stops as soon as the card leaves. Nobody has to remember anything: look at the table. |
 | ↺ **Reaction** | Like ongoing, but used once. To use it, turn the card sideways. A sideways card can't react again, but it still counts at the prestige. |
 
 - **Targeting:** a power **targets** a player or a card when it makes its user pick that specific player or card. Powers that hit everyone, or that name a rank, don't target.
@@ -136,15 +136,15 @@ Every power is one of three kinds. The kind is printed on the card.
   - Powers that check rank skip them, because the rank is unknown: The Tower, The Judge, The Executioner, The Knight and The Beggar.
   - Powers that pick a card can pick a face-down card blind. This includes The Thief, The Mercenary and The Magician, and The Wizard's tableau swap moves them along.
   - A discarded face-down card goes face up to the discard pile.
-- **Payments:** if a power makes you pay more than you have, pay everything you have. Before the prestige, you may fold instead of paying (4.5).
+- **Payments:** if a power makes you pay more than you have, pay everything you have. Before the prestige, you may fold instead of paying (3.5).
 - **Taking from the pot:** if a power takes more than the pot holds, take what's there. The Tax Collector is the exception.
-- **Hand size:** every power that gives you a card also takes one away, so you always have exactly as many cards as turns left to play them. The Juggler and The Jailer change *when* you play, not *how many* cards you play.
+- **Hand size:** every power that gives you a card also takes one away, so you never hold more cards than you started with. The Juggler and The Jailer change *when* you play. If The Jailer leaves you holding a card when the round ends, it goes into your tableau at the prestige (3.6).
 - **Rule changes can't be blocked.** These are The Hanged Man, The Herald, Temperance and the extra betting round from The King. Neither can players' changes to their own cards' ranks, such as The Lovers and The Prince.
 - **Protection from The Priestess** stops other players' powers that would take, move, swap, discard, look at or change your cards, or make you pay or fold. This includes powers that hit everyone, such as The Tower or The Moon: those powers simply skip you.
 - **Protection from The Armorer** is a smaller version of The Priestess's. It only stops other players' powers that would discard, swap, steal or move cards in your tableau. Your hand isn't protected, and you can still be made to pay or fold. Powers that hit everyone, such as The Tower, skip your tableau.
 - **The Priestess doesn't protect herself.** She can be discarded, stolen, swapped or moved like any other card. When a power picks a card by rank, ignore protected cards. For example, The Executioner discards your highest *unprotected* card, which is often The Priestess. A stolen Priestess protects her new owner.
 
-## 6. The Cards
+## 5. The Cards
 
 Cards marked ✦ are the original designs.
 
@@ -189,7 +189,7 @@ Cards marked ✦ are the original designs.
 | ✦ **The Thief** | ⚡ | Swap this card with a card in another player's tableau. |
 | **The Judge** | ⚡ | Name a rank. Discard every card of that rank from every tableau, except The Judge. |
 | **The Knight** | ⚡ | Challenge another player. Compare your highest card in play with theirs, and discard the lower one. If they tie, discard both. |
-| **The Jailer** | ⚡ | Choose another player who hasn't played yet this lap. They skip their turn this lap and play two cards next lap, one after the other. Both activate. No effect in the third lap. |
+| **The Jailer** | ⚡ | Choose another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn, one after the other. Both activate. |
 | **The Mirror** | ↺ | When a power targets you or a card in your tableau, you may turn The Mirror sideways and choose a new target for that power. The new target must be one the power could legally target. |
 | **The Moon** | ⚡ | Every player with cards in hand passes one card from their hand to the next player on their left who also has cards in hand. |
 
@@ -198,7 +198,7 @@ Cards marked ✦ are the original designs.
 |---|---|---|
 | **The Lovers** | ◆ | If another rank-7 card is in your tableau at the prestige, The Lovers counts as rank 13. |
 | **The Juggler** | ⚡ | Immediately play another card from your hand. It activates. You skip your next turn. If you have no cards in hand, no effect. |
-| **The Hermit** | ◆ | While The Hermit is in your tableau, every card you play is played face down (see 5, Face-down cards). The Hermit itself is played face up. |
+| **The Hermit** | ◆ | While The Hermit is in your tableau, every card you play is played face down (see 4, Face-down cards). The Hermit itself is played face up. |
 | **The Merchant** | ⚡ | Swap a card in your hand with a card in your tableau, other than The Merchant. The card you put into play doesn't activate its on-play power. If you have no cards in hand, no effect. |
 | **The Star** | ⚡ | Look at the top three cards of the deck. You may swap one card from your hand with one of them. Put the three back in any order. If you have no cards in hand, no effect. |
 | **The Sorcerer** | ⚡ | Choose another player. The next card they play doesn't activate its on-play power. |
@@ -249,26 +249,26 @@ Cards marked ✦ are the original designs.
 |---|---|---|
 | ✦ **The Dragon** | — | No effect. |
 
-## 7. Rulings
+## 6. Rulings
 
 - **The Fool copying The Miser:** you take half the pot and fold.
 - **The Fool copying The Thief:** the swapped card is The Fool, since it is "this card".
 - **The Fool's limits:** it can't copy The Priestess, The Hanged Man, The Mirror, The Usurer, The Queen or any other card with an ongoing or reaction power. Those powers live in the card, so a copy would need someone to remember it.
 - **Ongoing powers move with the card.** If The Thief takes a Hanged Man, the reversal stays on: it is still in a tableau. If The Executioner discards it, the reversal ends.
 - **The Hanged Man as your last card:** you fold, your tableau is discarded and the reversal ends before it starts. In practice, it has to be played in the first or second lap. Ways around that:
-  - Cry with it. It has no power in the cry spot, so nothing happens, but you avoid the fold.
+  - Cry with it. It has no power in the nest, so nothing happens, but you avoid the fold.
   - The Jailer gives you two plays in the third lap: play The Hanged Man first, while you still hold a card.
   - The Necromancer, played late, can raise a discarded Hanged Man into play. That counts as putting it into play, not playing it, so you show nothing and don't fold.
   - The Merchant puts it into play without its on-play power, which means without the reveal. The same goes for a Hanged Man played by a player under The Sorcerer.
   - Under The Hermit it is played face down, so it never has any power, not even at the prestige.
-- **Nothing to remember:** a skipped on-play power is simply over. Whether an ongoing power works can always be read from the table: the card must be face up, in a tableau, and outside the cry spot.
+- **Nothing to remember:** a skipped on-play power is simply over. Whether an ongoing power works can always be read from the table: the card must be face up, in a tableau, and outside the nest. Cards turned face up at the prestige don't count: they never have powers.
 - **The Herald and Temperance change the cry for betting and for powers.** They don't change the cry card's rank at the prestige, or an ante already paid.
-- **The Usurer and The World** make payments at the prestige, so the player who owes them can't fold to escape (4.5).
+- **The Usurer and The World** make payments at the prestige, so the player who owes them can't fold to escape (3.5).
 - **The Mirror against powers that hit everyone** (The Tower, The Moon, The Emperor): these powers don't target anyone, so The Mirror can't redirect them.
 
 ---
 
-## 8. The Best Possible Opening Hand
+## 7. The Best Possible Opening Hand
 
 ### The Priestess, The Dragon and The King (1, 13, 12)
 
@@ -280,7 +280,7 @@ Cards marked ✦ are the original designs.
    - or steal The Priestess and turn the prestige upside down, so the thief holds the only 1.
    Losing The Priestess alone isn't enough: you still hold 13 and 12.
 3. **The King earns extra dragons.** It forces an extra betting round on a table full of players who know they are losing, and when it ends you take a dragon for each of them.
-4. **How to play it.** If you aren't the crier, play The Priestess first, then The Dragon, then The King. If you are the crier, cry with The King. The cry spot keeps it safe, and it sets a 12-dragon ante. Never cry with The Priestess, because she has no power in the cry spot. Never roar.
+4. **How to play it.** If you aren't the crier, play The Priestess first, then The Dragon, then The King. If you are the crier, cry with The King. The nest keeps it safe, and it sets a 12-dragon ante. Never cry with The Priestess, because she has no power in the nest. Never roar.
 
 **What can still beat it:**
 - **Two blows** in the same round, as above.
