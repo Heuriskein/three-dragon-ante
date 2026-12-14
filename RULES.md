@@ -49,7 +49,7 @@ At the start of every round, the dealer shuffles all 49 cards together and deals
    - **no power can affect it**: it can't be targeted, discarded, swapped, moved or copied, and it stays put when tableaus are swapped;
    - it **still counts at the prestige** for whoever owns it.
 5. The cry sets:
-   - **The ante:** starting with the crier and going left, each player pays dragons equal to the cry into the pot, or folds.
+   - **The ante:** starting with the crier and going left, each player pays dragons equal to the cry into the pot. Every player except the crier may fold instead.
    - **The betting limit:** no single bet or raise this round may be more than the cry.
 6. The crier counts as having played their card for the first lap.
 7. If the crier folds, leave the cry where it is. It still sets the cry for the round, but it no longer belongs to anyone. The next player to the crier's left who is still in leads from then on.
@@ -80,7 +80,7 @@ A player with The Devil in their tableau doesn't take part in betting. Skip them
 
 ### 3.5 Folding
 You may fold only:
-- instead of paying the ante, including the ante on your own cry;
+- instead of paying the ante, unless you are the crier;
 - during betting, when there is a bet you would have to call;
 - when a power says you may.
 
