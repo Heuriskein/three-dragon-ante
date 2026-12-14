@@ -140,7 +140,8 @@ Every power is one of three kinds. The kind is printed on the card.
 - **Taking from the pot:** if a power takes more than the pot holds, take what's there. The Tax Collector is the exception.
 - **Hand size:** every power that gives you a card also takes one away, so you always have exactly as many cards as turns left to play them. The Juggler and The Jailer change *when* you play, not *how many* cards you play.
 - **Rule changes can't be blocked.** These are The Hanged Man, The Herald, Temperance and the extra betting round from The King. Neither can players' changes to their own cards' ranks, such as The Lovers and The Prince.
-- **Protection** (The Priestess, The Armorer) stops powers that would take, move, swap, discard, look at or change your protected cards, or make you pay or fold. This includes powers that hit everyone, such as The Tower or The Moon: those powers simply skip you.
+- **Protection from The Priestess** stops other players' powers that would take, move, swap, discard, look at or change your cards, or make you pay or fold. This includes powers that hit everyone, such as The Tower or The Moon: those powers simply skip you.
+- **Protection from The Armorer** is a smaller version of The Priestess's. It only stops other players' powers that would discard, swap, steal or move cards in your tableau. Your hand isn't protected, and you can still be made to pay or fold. Powers that hit everyone, such as The Tower, skip your tableau.
 - **The Priestess doesn't protect herself.** She can be discarded, stolen, swapped or moved like any other card. When a power picks a card by rank, ignore protected cards. For example, The Executioner discards your highest *unprotected* card, which is often The Priestess. A stolen Priestess protects her new owner.
 
 ## 6. The Cards
