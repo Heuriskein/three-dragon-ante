@@ -140,7 +140,7 @@ Cards marked ✦ are the original designs.
 ### Rank 1: one card
 | Name | Power |
 |---|---|
-| ✦ **The Priestess** | ◆ **Ongoing:** Other players' powers can't affect you or your other cards, and powers that would evaluate rank ignore them. Changes to the rules still apply to you. |
+| ✦ **The Priestess** | ◆ **Ongoing:** Other players' powers can't affect you or your other cards (not The Priestess herself), and powers that would evaluate rank ignore them. Changes to the rules still apply to you. |
 
 ### Rank 2: two cards
 | Name | Power |
