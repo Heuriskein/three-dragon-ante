@@ -179,7 +179,7 @@ Cards marked ✦ are the original designs.
 | **The Judge** | ⚡ **On play:** Name a rank. Discard every card of that rank from every tableau, except The Judge. |
 | **The Knight** | ⚡ **On play:** Target another player to challenge. If either of you has no cards outside the nest, no effect. Otherwise, compare your highest card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. |
 | **The Jailer** | ⚡ **On play:** Target another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn this round, one after the other. Both activate. If they have no next turn, the extra card goes in face down at the prestige (3.6). |
-| **The Mirror** | ↺ **Reaction:** When a power targets you or a card in your tableau, you may discard The Mirror to redirect that target. Pick a new one the power could legally target, other than you or your cards. It can be the player who used the power. That player still does everything else the power says. |
+| **The Mirror** | ↺ **Reaction:** When a power targets you or a card in your tableau, you may discard The Mirror from your tableau to redirect that target. Pick a new one the power could legally target, other than you or your cards. It can be the player who used the power. That player still does everything else the power says. |
 | **The Moon** | ⚡ **On play:** Every player with cards in hand passes one card from their hand to the next player on their left who also has cards in hand. |
 
 ### Rank 7: seven cards
@@ -231,7 +231,7 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | ✦ **The King** | ⚡ **On play:** Start another betting round immediately. When it ends, take 1 dragon from the pot for each player still in. |
-| **The Queen** | ↺ **Reaction:** When another player plays a card, you may discard The Queen to cancel its on-play power completely. |
+| **The Queen** | ↺ **Reaction:** When another player plays a card, you may discard The Queen from your tableau to cancel its on-play power completely. |
 
 ### Rank 13: one card
 | Name | Power |
