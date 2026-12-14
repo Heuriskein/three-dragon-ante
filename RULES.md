@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Copies | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
 
-- **Dragons:** gold coins. Each player brings whatever stake the table agrees on. 50 dragons is a good default.
+- **Dragons:** gold coins. There is no limit: a player who runs low simply takes more. 50 dragons each is a good starting pile.
 
 ## 2. Glossary
 
@@ -73,10 +73,9 @@ A betting round begins with the crier, or with the next player to the crier's le
 
 The cry limits each single bet or raise, but there is **no limit on the number of raises**. Betting continues until every player still in has either called the last bet or raise or folded.
 
-**Covering:** you may only bet or raise what you can show you hold. If you cannot cover a call, you may go **all in**: put in all your dragons and stay in the round. There are **no side pots**: an all-in player can still win the whole pot. Your stack is the most you can lose in a round.
+A player with The Devil in their tableau doesn't take part in betting. Skip them, and if the betting round would begin with them, begin with the next player to their left who is still in.
 
 **Table manners (customary, not required):**
-- Driving a player out of the game with a bet they cannot cover is bad form.
 - Taking back a raise so that a player can stay in is generally allowed. Some players do it as a bluff.
 
 ### 3.5 Folding
@@ -113,7 +112,7 @@ Then players compare tableaus, cries included:
 Before the pot is awarded, any player who owes The Usurer's payment pays it into the pot. Then the winner takes the pot, or the tied players split it, and any other payments due at the prestige are made (The World). Then collect all the cards, pass the deal left, and start the next round.
 
 ### 3.7 Winning the game
-A player who cannot pay the ante at the start of a round is out of the game. The last player left with dragons wins. For a shorter game, agree on a number of rounds or a time limit beforehand; when it runs out, the player with the most dragons wins.
+Nobody wins the game. Each round, players win and lose dragons, and you play for as long as the table likes.
 
 ## 4. How Powers Work
 
@@ -137,13 +136,12 @@ Every power is one of three kinds. The kind is printed on the card.
   - Powers that check rank skip them, because the rank is unknown: The Tower, The Judge, The Executioner, The Knight and The Beggar.
   - Powers that pick a card can pick a face-down card blind. This includes The Thief, The Mercenary and The Magician, and The Wizard's tableau swap moves them along.
   - A discarded face-down card goes face up to the discard pile.
-- **Payments:** if a power makes you pay more than you have, pay everything you have. Before the prestige, you may fold instead of paying another player's power (3.5).
-- **Paying for your own power:** The Assassin and The Mercenary make you pay another player as the price of their power. If you can't pay the full amount, pay nothing, and the power has no effect.
+- **Payments:** before the prestige, you may fold instead of paying for another player's power (3.5).
 - **Taking from the pot:** if a power takes more than the pot holds, take what's there. The Tax Collector is the exception.
 - **Hand size:** every power that gives you a card also takes one away, so you never hold more cards than you started with. The Juggler and The Jailer change *when* you play. If The Jailer leaves you holding a card when the round ends, it goes into your tableau at the prestige (3.6).
 - **Rule changes can't be blocked.** These are The Hanged Man, The Herald, Temperance and the extra betting round from The King. Neither can players' changes to their own cards' ranks, such as The Lovers and The Prince.
-- **Protection from The Priestess** stops other players' powers that would take, move, swap, discard, look at or change your cards, or make you pay or fold. This includes powers that hit everyone, such as The Tower or The Moon: those powers simply skip you.
-- **Protection from The Armorer** is a smaller version of The Priestess's. It only stops other players' powers that would discard, swap, steal or move cards in your tableau. Your hand isn't protected, and you can still be made to pay or fold. Powers that hit everyone, such as The Tower, skip your tableau.
+- **Protection from The Priestess** stops other players' powers that would take, move, swap, discard, look at or change your cards, put a card into your tableau, or make you pay or fold. This includes powers that hit everyone, such as The Tower or The Moon: those powers simply skip you.
+- **Protection from The Armorer** is a smaller version of The Priestess's. It only stops other players' powers that would discard, swap, steal or move cards in your tableau. Your hand isn't protected, you can still be made to pay or fold, and other players can still put cards into your tableau (such as The Devil). Powers that hit everyone, such as The Tower, skip your tableau.
 - **The Priestess doesn't protect herself.** She can be discarded, stolen, swapped or moved like any other card. When a power picks a card by rank, ignore protected cards. For example, The Executioner discards your highest *unprotected* card, which is often The Priestess. A stolen Priestess protects her new owner.
 
 ## 5. The Cards
@@ -181,7 +179,7 @@ Cards marked ✦ are the original designs.
 |---|---|---|
 | **The Tower** | ⚡ | Discard every card of rank 11 or higher from every tableau, your own included. |
 | **The Magician** | ⚡ | Swap any two cards in play. They may be in any tableaus, including the same one. |
-| **The Devil** | ⚡ | Choose another player. They fold immediately, or they may not choose to fold for the rest of the round. If they can't cover a bet, they go all in. |
+| **The Devil** | ⚡ ◆ | Put The Devil into another player's tableau, not your own. They may fold now. While The Devil is in your tableau, you can't choose to fold and you don't take part in betting. Instead, at the start of each betting round, pay dragons equal to the cry into the pot. |
 | **The Mercenary** | ⚡ | Pay another player 5 dragons. Take a card of your choice from their tableau and put it into yours. |
 | **The Witch** | ⚡ | Look at another player's hand and discard one card from it. They draw a replacement from the deck. |
 
@@ -257,6 +255,12 @@ Cards marked ✦ are the original designs.
 - **The Fool copying The Thief:** the swapped card is The Fool, since it is "this card".
 - **The Fool's limits:** it can't copy The Priestess, The Hanged Man, The Mirror, The Usurer, The Queen or any other card with an ongoing or reaction power. Those powers live in the card, so a copy would need someone to remember it.
 - **Ongoing powers move with the card.** If The Thief takes a Hanged Man, the reversal stays on: it is still in a tableau. If The Executioner discards it, the reversal ends.
+- **The Devil** works for whoever's tableau it is in, like any ongoing power:
+  - It counts as a rank-5 card in that tableau at the prestige. The player who played it has one card fewer.
+  - The Thief, The Wizard, The Magician and The Mercenary can move it, including into your own tableau.
+  - If it reaches play without its on-play power, it lands in your own tableau and its ongoing power works on you. That happens when you play it under The Sorcerer, or put it into play with The Merchant or The Necromancer.
+  - Discarding it frees whoever held it, for example with The Executioner, The Knight or The Judge naming 5.
+  - Its payment is made at the start of every betting round, including the extra one from The King.
 - **The Hanged Man as your last card:** you fold, your tableau is discarded and the reversal ends before it starts. In practice, it has to be played in the first or second lap. Ways around that:
   - Cry with it. It has no power in the nest, so nothing happens, but you avoid the fold.
   - The Jailer gives you two plays in the third lap: play The Hanged Man first, while you still hold a card.
