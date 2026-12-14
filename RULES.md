@@ -170,7 +170,7 @@ Cards marked ✦ are the original designs.
 | Name | Kind | Power |
 |---|---|---|
 | ✦ **The Wizard** | ⚡ | Swap tableaus with another player. Cannot be used on a player with a different number of cards in play. Cries don't count, and they stay where they are. The Wizard does count, and moves with your tableau. |
-| **The Executioner** | ⚡ | Discard the highest-ranked card in another player's tableau. If cards tie for highest, its owner chooses which one goes. |
+| **The Executioner** | ⚡ | Discard the highest-ranked card in another player's tableau, not counting the nest. If they have no cards outside the nest, no effect. If cards tie for highest, its owner chooses which one goes. |
 | **The Necromancer** | ⚡ | Put any card from the discard pile into your tableau. |
 | **The Tax Collector** | ⚡ | Take dragons from the pot equal to the number of cards in all tableaus, cries and this card included. If the pot holds fewer, take nothing and fold. |
 
@@ -188,7 +188,7 @@ Cards marked ✦ are the original designs.
 |---|---|---|
 | ✦ **The Thief** | ⚡ | Swap this card with a card in another player's tableau. |
 | **The Judge** | ⚡ | Name a rank. Discard every card of that rank from every tableau, except The Judge. |
-| **The Knight** | ⚡ | Challenge another player. Compare your highest card in play with theirs, and discard the lower one. If they tie, discard both. |
+| **The Knight** | ⚡ | Challenge another player. Compare your highest card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. If either of you has no cards outside the nest, no effect. |
 | **The Jailer** | ⚡ | Choose another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn, one after the other. Both activate. |
 | **The Mirror** | ↺ | When a power targets you or a card in your tableau, you may turn The Mirror sideways and choose a new target for that power. The new target must be one the power could legally target. |
 | **The Moon** | ⚡ | Every player with cards in hand passes one card from their hand to the next player on their left who also has cards in hand. |
@@ -221,7 +221,7 @@ Cards marked ✦ are the original designs.
 | **The Highwayman** | ⚡ | Each player who hasn't played a card yet this lap pays you 2 dragons. |
 | **The World** | ◆ | If you win the prestige, each other player still in pays you dragons equal to the cry. |
 | **The Herald** | ◆ | The cry counts as 9. If Temperance is also in play, both have no effect. |
-| **The Beggar** | ⚡ | If your tableau holds the lowest face-up card on the table (ties count), take 5 dragons from the pot. Otherwise, take 1. |
+| **The Beggar** | ⚡ | If your tableau holds the lowest face-up card in any tableau, cries included (ties count), take 5 dragons from the pot. Otherwise, take 1. |
 
 ### Rank 10: four cards
 | Name | Kind | Power |
