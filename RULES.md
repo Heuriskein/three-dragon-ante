@@ -152,7 +152,7 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | ✦ **The Miser** | ⚡ **On play:** Immediately take half the pot (rounded down) and fold. |
-| **The Hanged Man** | ◆ **Ongoing:** The prestige is turned upside down: the **lowest** cards win. Compare lowest first, then second-lowest, and so on. |
+| **The Witch** | ⚡ **On play:** Target another player. Look at their hand and discard one card from it. They draw a replacement from the deck. |
 | **The Moneylender** | ⚡ **On play:** Each other player pays you dragons equal to the cry. |
 
 ### Rank 4: four cards
@@ -170,7 +170,7 @@ Cards marked ✦ are the original designs.
 | **The Magician** | ⚡ **On play:** Target any two cards in play and swap them. They may be in any tableaus, including the same one. Neither card activates its on-play power. |
 | **The Devil** | ⚡ **On play:** Target another player and put The Devil into their tableau. They may fold now. ◆ **Ongoing:** You can't choose to fold and you don't take part in betting. Instead, at the start of each betting round, pay dragons equal to the cry into the pot. |
 | **The Mercenary** | ⚡ **On play:** Target a card in another player's tableau. Pay its owner 5 dragons and put the card into your tableau. It doesn't activate its on-play power. |
-| **The Witch** | ⚡ **On play:** Target another player. Look at their hand and discard one card from it. They draw a replacement from the deck. |
+| **The Hanged Man** | ◆ **Ongoing:** The prestige is turned upside down: the **lowest** cards win. Compare lowest first, then second-lowest, and so on. |
 
 ### Rank 6: six cards
 | Name | Power |
