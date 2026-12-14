@@ -122,14 +122,14 @@ Every power is one of three kinds. Each power on a card starts with its kind.
 |---|---|
 | ⚡ **On play** | Once, when the card is played from your hand into your tableau (not as the cry). A card that goes back to a hand triggers again when it is next played. |
 | ◆ **Ongoing** | Whenever the card is face up in a tableau, outside the nest. It works for whoever's tableau the card is in, and stops as soon as the card leaves. |
-| ↺ **Reaction** | Like ongoing, but used once. To use it, turn the card sideways. A sideways card can't react again, but it still counts at the prestige. |
+| ↺ **Reaction** | Like ongoing, but used once: using it discards the card. |
 
 - **Targeting:** a power targets only if its text says "target".
 - **Valid targets:** a target is valid only if all of the power can happen to it. If any part would be prevented (for example by The Priestess, The Armorer, the nest or an empty hand), choose another target. Parts that begin with "if" or "may" don't count, because they are allowed not to happen. If there is no valid target, the power has no effect.
 - **Order:** an on-play power resolves fully before the next player acts. If several players want to react to the same power, go left from the player who played it. A cancelled power can't also be redirected.
 - **"Another player"** always means a player who is still in.
 - **Discarded** cards go face up to the top of the discard pile.
-- **Moved cards keep their facing:** a sideways card stays sideways, and a face-down card stays face down. A card that enters play from a hand or the discard pile always enters upright.
+- **Moved cards keep their facing:** a face-down card stays face down.
 - **Taking from the pot:** if a power takes more than the pot holds, take what's there.
 - **Face-down cards** (from The Hermit) have no powers, even once revealed at the prestige. Their owner may look at them at any time. Powers that check rank skip them; powers that pick a card can pick one blind.
 
@@ -179,7 +179,7 @@ Cards marked ✦ are the original designs.
 | **The Judge** | ⚡ **On play:** Name a rank. Discard every card of that rank from every tableau, except The Judge. |
 | **The Knight** | ⚡ **On play:** Target another player to challenge. If either of you has no cards outside the nest, no effect. Otherwise, compare your highest card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. |
 | **The Jailer** | ⚡ **On play:** Target another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn this round, one after the other. Both activate. If they have no next turn, the extra card goes in face down at the prestige (3.6). |
-| **The Mirror** | ↺ **Reaction:** When a power targets you or a card in your tableau, you may turn The Mirror sideways to redirect that target. Pick a new one the power could legally target, other than you or your cards. It can be the player who used the power. That player still does everything else the power says. |
+| **The Mirror** | ↺ **Reaction:** When a power targets you or a card in your tableau, you may discard The Mirror to redirect that target. Pick a new one the power could legally target, other than you or your cards. It can be the player who used the power. That player still does everything else the power says. |
 | **The Moon** | ⚡ **On play:** Every player with cards in hand passes one card from their hand to the next player on their left who also has cards in hand. |
 
 ### Rank 7: seven cards
@@ -231,7 +231,7 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | ✦ **The King** | ⚡ **On play:** Start another betting round immediately. When it ends, take 1 dragon from the pot for each player still in. |
-| **The Queen** | ↺ **Reaction:** When a power targets any card in play, you may turn The Queen sideways to cancel that power completely. |
+| **The Queen** | ↺ **Reaction:** When any player uses an on-play power, you may discard The Queen to cancel that power completely. |
 
 ### Rank 13: one card
 | Name | Power |
