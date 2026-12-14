@@ -8,6 +8,12 @@
 
 Crying with The Dragon is called a **roar**. The Dragon is completely safe in the nest, and nothing outranks it. The main way to beat a roar is The Hanged Man, which turns the prestige upside down and makes The Dragon the roarer's worst card. (The Lovers and The Prince can count as 13, but that only ties The Dragon, and the tie is decided by the next cards.) So every other player has to decide whether a 13-dragon ante is worth it. Anyone who calls a roar either holds The Hanged Man and expects to win a very expensive round, is bluffing that they hold it, or is a fool. Most players fold, which usually leaves the roarer winning a pot that holds only their own 13 dragons. It is widely considered a terrible play.
 
+## The Final Betting Round
+
+In most rounds the final betting round has no hidden information. Every card is face up on the table, so everyone can work out the prestige, and players who know they've lost simply fold. The round exists for the times when something is still hidden: a face-down card from The Hermit, or a card The Jailer left in someone's hand to go in face down at the prestige. Then it gives players one last chance to bluff it out.
+
+In practice, the betting round after the second lap is usually the last one that matters.
+
 ## The Best Possible Opening Hand
 
 ### The Priestess, The Dragon and The King (1, 13, 12)
