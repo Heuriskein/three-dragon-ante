@@ -170,24 +170,24 @@ Cards marked ✦ are the original designs.
 ### Rank 4: four cards
 | Name | Kind | Power |
 |---|---|---|
-| ✦ **The Wizard** | ⚡ | Swap tableaus with another player. Cannot be used on a player with a different number of cards in play. Cries don't count, and they stay where they are. The Wizard does count, and moves with your tableau. |
+| ✦ **The Wizard** | ⚡ | Swap tableaus with another player. Cannot be used on a player with a different number of cards in play. Cries don't count, and they stay where they are. The Wizard does count, and moves with your tableau. Moved cards don't activate their on-play powers. |
 | **The Executioner** | ⚡ | Discard the highest-ranked card in another player's tableau, not counting the nest. If they have no cards outside the nest, no effect. If cards tie for highest, its owner chooses which one goes. |
-| **The Necromancer** | ⚡ | Put any card from the discard pile into your tableau. |
+| **The Necromancer** | ⚡ | Put any card from the discard pile into your tableau. It doesn't activate its on-play power. |
 | **The Tax Collector** | ⚡ | Take dragons from the pot equal to the number of cards in all tableaus, cries and this card included. If the pot holds fewer, take nothing and fold. |
 
 ### Rank 5: five cards
 | Name | Kind | Power |
 |---|---|---|
 | **The Tower** | ⚡ | Discard every card of rank 11 or higher from every tableau, your own included. |
-| **The Magician** | ⚡ | Swap any two cards in play. They may be in any tableaus, including the same one. |
+| **The Magician** | ⚡ | Swap any two cards in play. They may be in any tableaus, including the same one. Neither card activates its on-play power. |
 | **The Devil** | ⚡ ◆ | Put The Devil into another player's tableau, not your own. They may fold now. While The Devil is in your tableau, you can't choose to fold and you don't take part in betting. Instead, at the start of each betting round, pay dragons equal to the cry into the pot. |
-| **The Mercenary** | ⚡ | Pay another player 5 dragons. Take a card of your choice from their tableau and put it into yours. |
+| **The Mercenary** | ⚡ | Pay another player 5 dragons. Take a card of your choice from their tableau and put it into yours. It doesn't activate its on-play power. |
 | **The Witch** | ⚡ | Look at another player's hand and discard one card from it. They draw a replacement from the deck. |
 
 ### Rank 6: six cards
 | Name | Kind | Power |
 |---|---|---|
-| ✦ **The Thief** | ⚡ | Swap this card with a card in another player's tableau. |
+| ✦ **The Thief** | ⚡ | Swap this card with a card in another player's tableau. Neither card activates its on-play power. |
 | **The Judge** | ⚡ | Name a rank. Discard every card of that rank from every tableau, except The Judge. |
 | **The Knight** | ⚡ | Challenge another player. Compare your highest card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. If either of you has no cards outside the nest, no effect. |
 | **The Jailer** | ⚡ | Choose another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn this round, one after the other. Both activate. If they have no next turn, the extra card goes in face down at the prestige (3.6). |
@@ -265,7 +265,7 @@ Cards marked ✦ are the original designs.
 - **The Hanged Man as your last card:** you fold, your tableau is discarded and the reversal ends before it starts. In practice, it has to be played in the first or second lap. Ways around that:
   - Cry with it. It has no power in the nest, so nothing happens, but you avoid the fold.
   - The Jailer gives you two plays in the third lap: play The Hanged Man first, while you still hold a card.
-  - The Necromancer, played late, can raise a discarded Hanged Man into play. That counts as putting it into play, not playing it, so you show nothing and don't fold.
+  - The Necromancer, played late, can raise a discarded Hanged Man into play. Its on-play power doesn't activate, so you show nothing and don't fold.
   - The Merchant puts it into play without its on-play power, which means without the reveal. The same goes for a Hanged Man played by a player under The Sorcerer.
   - Under The Hermit it is played face down, so it never has any power, not even at the prestige.
 - **Nothing to remember:** a skipped on-play power is simply over. Whether an ongoing power works can always be read from the table: the card must be face up, in a tableau, and outside the nest. Cards turned face up at the prestige don't count: they never have powers. The only things to remember are the delayed effects of The Sorcerer, The Juggler and The Jailer, and those all end with the round.
