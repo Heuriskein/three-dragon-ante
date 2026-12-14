@@ -15,8 +15,8 @@
 ## Real ambiguities
 
 - [x] **4. Elimination timing (3.7).** *Dropped: players can keep buying in.* "Cannot pay the ante at the start of a round", but the ante is set by the cry, after the deal. Does a roar knock out everyone with fewer than 13 dragons, or can they fold? Also: what about a player who can't afford the 3-dragon payments for passing the arrow?
-- [x] **5. Split pots.** *Decided: a split counts as losing for both cards. The Usurer's payment goes into the pot for the next round (Rulings).* If the pot is split, does The Usurer's owner pay? Which winner gets the money? Does The World pay out to a winner who only tied?
-- [ ] **6. Side pots.** Which pot do The Miser, Bard, Usurer, King, Pilgrim, Beggar and Tax Collector take from?
+- [x] **5. Split pots.** *Decided: a split counts as losing for both cards. The Usurer's payment goes into the pot before it's awarded or split (3.6, the card, Rulings).* If the pot is split, does The Usurer's owner pay? Which winner gets the money? Does The World pay out to a winner who only tied?
+- [x] **6. Side pots.** *Moot: side pots removed. An all-in player can win the whole pot (3.4).* Which pot do The Miser, Bard, Usurer, King, Pilgrim, Beggar and Tax Collector take from?
 - [ ] **7. Replaying on-play cards.** The Merchant can return The Moneylender (for example) to your hand to be played again. That conflicts with "it never triggers again" in section 4.
 - [ ] **8. Cries and rank checks.** The Executioner picks the "highest card in another player's tableau", and the cry is part of the tableau but can't be discarded. The same goes for The Knight's "your highest card in play". State that these powers skip the nest.
 - [ ] **9. The Beggar.** "Lowest face-up card on the table" includes the discard pile. Change it to "in play".

@@ -73,7 +73,7 @@ A betting round begins with the crier, or with the next player to the crier's le
 
 The cry limits each single bet or raise, but there is **no limit on the number of raises**. Betting continues until every player still in has either called the last bet or raise or folded.
 
-**Covering:** you may only bet or raise what you can show you hold. If you cannot cover a call, you may go **all in**: put in all your dragons and stay in the round. An all-in player can win at most what they put in, plus an equal amount from each other player. Any extra goes to a side pot, which only the players who paid into it can win.
+**Covering:** you may only bet or raise what you can show you hold. If you cannot cover a call, you may go **all in**: put in all your dragons and stay in the round. There are **no side pots**: an all-in player can still win the whole pot. Your stack is the most you can lose in a round.
 
 **Table manners (customary, not required):**
 - Driving a player out of the game with a bet they cannot cover is bad form.
@@ -110,7 +110,7 @@ Then players compare tableaus, cries included:
 3. A player who runs out of cards to compare loses the tie. This can happen when powers have removed some of their cards.
 4. If players are still tied after every card, they **split the pot**. Any odd dragons stay in the pot for the next round.
 
-The winner takes the pot, and anyone who owes a payment at the prestige makes it. Then collect all the cards, pass the deal left, and start the next round.
+Before the pot is awarded, any player who owes The Usurer's payment pays it into the pot. Then the winner takes the pot, or the tied players split it, and any other payments due at the prestige are made (The World). Then collect all the cards, pass the deal left, and start the next round.
 
 ### 3.7 Winning the game
 A player who cannot pay the ante at the start of a round is out of the game. The last player left with dragons wins. For a shorter game, agree on a number of rounds or a time limit beforehand; when it runs out, the player with the most dragons wins.
@@ -212,7 +212,7 @@ Cards marked ✦ are the original designs.
 | **The Armorer** | ◆ | No other player can discard, swap, steal or move cards in your tableau. |
 | **The Emperor** | ⚡ | Every player still in, you included, adds dragons equal to the cry to the pot. |
 | **The Spy** | ⚡ | Look at another player's hand. |
-| **The Usurer** | ⚡ ◆ | Take dragons from the pot equal to the cry. If you reach the prestige and don't win it, pay the winner twice the cry. If you fold before the prestige, you owe nothing. |
+| **The Usurer** | ⚡ ◆ | Take dragons from the pot equal to the cry. If you reach the prestige and don't win it, pay twice the cry into the pot before it is awarded. If you fold before the prestige, you owe nothing. |
 | **The Cleric** | ⚡ | Swap a card in your hand with the top card of the discard pile. If you have no cards in hand, or the pile is empty, no effect. |
 | **The Gravedigger** | ⚡ | Discard a card from your hand and draw a replacement from the deck. If you have no cards in hand, no effect. |
 
@@ -267,6 +267,6 @@ Cards marked ✦ are the original designs.
 - **The Herald and Temperance change the cry for betting and for powers.** They don't change the cry card's rank at the prestige, or an ante already paid.
 - **The Usurer and The World** make payments at the prestige, so the player who owes them can't fold to escape (3.5).
 - **The Usurer's debt goes with the card.** Its payment is part of its ongoing power, so it works for whoever's tableau it is in. If The Thief, The Wizard or The Magician moves The Usurer into another tableau, the new owner owes the payment at the prestige. The dragons taken when it was played stay with the player who played it. If The Usurer is discarded, nobody owes anything.
-- **A split pot counts as losing,** for The Usurer and The World alike. The World pays nothing to a player who split the pot. A player who holds The Usurer pays twice the cry even if they were one of the players who split. Nobody won, so the payment goes into the pot for the next round, like the odd dragons from the split.
+- **A split pot counts as losing,** for The Usurer and The World alike. The World pays nothing to a player who split the pot. A player who holds The Usurer pays twice the cry into the pot even if they are one of the players splitting it. The payment goes in before the split, so splitting two ways, they get half of it back.
 - **Your own powers don't let you fold** (3.5). A player holding The Usurer can't escape it by playing The Emperor and folding to their own payment, and a player holding The Pilgrim can't collect from it that way.
 - **The Mirror against powers that hit everyone** (The Tower, The Moon, The Emperor): these powers don't target anyone, so The Mirror can't redirect them.
