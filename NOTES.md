@@ -24,27 +24,27 @@ In practice, the betting round after the second lap is usually the last one that
 
 ## The Best Possible Opening Hand
 
-### The Priestess, The Dragon and The King (1, 13, 12)
+### The Goddess, The Dragon and The King (1, 13, 12)
 
 **Why it is the strongest:**
 
-1. **It wins either way up.** You hold the only 13 and one of the two 12s, so normally your top two cards beat everyone else's. Only a completed Lovers (14) outranks them. If The Hanged Man turns the prestige upside down, your Priestess is the only 1 in the deck, so your lowest card wins instead.
-2. **It takes two blows to beat.** While The Priestess is in play, nothing can touch you, your Dragon or your King. To beat you, an opponent has to get rid of The Priestess first and then hit you again:
-   - remove The Priestess, then remove The Dragon;
-   - or steal The Priestess and turn the prestige upside down, so the thief holds the only 1.
-   Losing The Priestess alone isn't enough: you still hold 13 and 12.
+1. **It wins either way up.** You hold the only 13 and one of the two 12s, so normally your top two cards beat everyone else's. Only a completed Lovers (14) outranks them. If The Hanged Man turns the prestige upside down, your Goddess is the only 1 in the deck, so your lowest card wins instead.
+2. **It takes two blows to beat.** While The Goddess is in play, nothing can touch you, your Dragon or your King. To beat you, an opponent has to get rid of The Goddess first and then hit you again:
+   - remove The Goddess, then remove The Dragon;
+   - or steal The Goddess and turn the prestige upside down, so the thief holds the only 1.
+   Losing The Goddess alone isn't enough: you still hold 13 and 12.
 3. **The King earns extra dragons.** It forces an extra betting round on a table full of players who know they are losing, and when it ends you take a dragon for each of them.
-4. **How to play it.** If you aren't the crier, play The Priestess first, then The Dragon, then The King. If you are the crier, cry with The King. The nest keeps it safe, and it sets a 12-dragon ante. Never cry with The Priestess, because she has no power in the nest. Never roar.
+4. **How to play it.** If you aren't the crier, play The Goddess first, then The Dragon, then The King. If you are the crier, cry with The King. The nest keeps it safe, and it sets a 12-dragon ante. Never cry with The Goddess, because she has no power in the nest. Never roar.
 
 **What can still beat it:**
 - **Two blows** in the same round, as above.
-- **The Lovers.** An opponent with The Lovers and another 7 counts it as 14, which beats your Dragon outright. This is the hand's most realistic threat. Your Priestess can't stop it, because it's a change they make to their own card, but you can see it coming: The Lovers sits face up for laps, even if its partner is hidden in the nest or face down.
+- **The Lovers.** An opponent with The Lovers and another 7 counts it as 14, which beats your Dragon outright. This is the hand's most realistic threat. Your Goddess can't stop it, because it's a change they make to their own card, but you can see it coming: The Lovers sits face up for laps, even if its partner is hidden in the nest or face down.
 - **The Prince.** An opponent can count The Prince as 13, because your King is in another player's tableau. With The Queen and any card ranked 2 or higher, that beats your 13, 12, 1. This is very rare.
-- **The opening.** Before The Priestess is in play, the players who act before you can still reach your hand. The Witch can discard your Dragon, and The Burglar can steal it.
+- **The opening.** Before The Goddess is in play, the players who act before you can still reach your hand. The Witch can discard your Dragon, and The Burglar can steal it.
 - **The money problem.** The hand is so obviously strong once it hits the table that sensible players fold early. You win a small pot instead of a big one.
 
 **Odds:** any one player is dealt this exact hand about once in **18,424 deals**.
 
-**Why not The Priestess, The Hanged Man and a third card?** Play The Priestess early and The Hanged Man later, and only you hold a 1 under the reversal. But a single blow breaks it. A Thief, Mercenary or Magician that takes The Priestess hands the thief the only 1, under your own reversal. Once The Priestess is discarded, your lowest card is your third card or The Hanged Man's 5, which will usually lose to a 2. The Hanged Man itself is now unprotected too. Opponents hold at least one card that can take or discard The Priestess in 65% (3 players) to 90% (5 players) of deals.
+**Why not The Goddess, The Hanged Man and a third card?** Play The Goddess early and The Hanged Man later, and only you hold a 1 under the reversal. But a single blow breaks it. A Thief, Mercenary or Magician that takes The Goddess hands the thief the only 1, under your own reversal. Once The Goddess is discarded, your lowest card is your third card or The Hanged Man's 5, which will usually lose to a 2. The Hanged Man itself is now unprotected too. Opponents hold at least one card that can take or discard The Goddess in 65% (3 players) to 90% (5 players) of deals.
 
-> **Honourable mention, the hustler's hand: The Hanged Man, The Fool and The Assassin (5, 2, 2).** You hold both 2s, so while The Hanged Man is in play, only one card in the deck can beat your lowest card: The Priestess, the only 1. Play the two 2s first and The Hanged Man last, and the table gets no lap to answer the reversal. The catch is that your 2s sit face up for two laps, so an attentive table may see it coming. Use The Assassin early, on whoever looks most likely to hold The Priestess. It is a gamble, but it is the hand most likely to win a *big* pot.
+> **Honourable mention, the hustler's hand: The Hanged Man, The Fool and The Assassin (5, 2, 2).** You hold both 2s, so while The Hanged Man is in play, only one card in the deck can beat your lowest card: The Goddess, the only 1. Play the two 2s first and The Hanged Man last, and the table gets no lap to answer the reversal. The catch is that your 2s sit face up for two laps, so an attentive table may see it coming. Use The Assassin early, on whoever looks most likely to hold The Goddess. It is a gamble, but it is the hand most likely to win a *big* pot.

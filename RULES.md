@@ -125,7 +125,7 @@ Every power is one of three kinds. Each power on a card starts with its kind.
 | ↺ **Reaction** | Like ongoing, but used once: using it discards the card. |
 
 - **Targeting:** a power targets only if its text says "target".
-- **Valid targets:** a target is valid only if all of the power can happen to it. If any part would be prevented (for example by The Priestess, The Armorer, the nest or an empty hand), choose another target. Parts that begin with "if" or "may" don't count, because they are allowed not to happen. If there is no valid target, the power has no effect.
+- **Valid targets:** a target is valid only if all of the power can happen to it. If any part would be prevented (for example by The Goddess, The Blacksmith, the nest or an empty hand), choose another target. Parts that begin with "if" or "may" don't count, because they are allowed not to happen. If there is no valid target, the power has no effect.
 - **Order:** an on-play power resolves fully before the next player acts. If several players want to react to the same power, go left from the player who played it. A cancelled power can't also be redirected.
 - **"Another player"** always means a player who is still in.
 - **Discarded** cards go face up to the top of the discard pile.
@@ -140,7 +140,7 @@ Cards marked ✦ are the original designs.
 ### Rank 1: one card
 | Name | Power |
 |---|---|
-| ✦ **The Priestess** | ◆ **Ongoing:** During other players' on-play powers, you and your cards in play other than The Priestess can't be targeted and are otherwise ignored. |
+| ✦ **The Goddess** | ◆ **Ongoing:** During other players' on-play powers, you and your cards in play other than The Goddess can't be targeted and are otherwise ignored. |
 
 ### Rank 2: two cards
 | Name | Power |
@@ -196,7 +196,7 @@ Cards marked ✦ are the original designs.
 ### Rank 8: six cards
 | Name | Power |
 |---|---|
-| **The Armorer** | ◆ **Ongoing:** During other players' on-play powers, cards in your tableau are ignored by anything that would discard or move them. |
+| **The Blacksmith** | ◆ **Ongoing:** During other players' on-play powers, cards in your tableau are ignored by anything that would discard or move them. |
 | **The Emperor** | ⚡ **On play:** Every player still in, you included, adds dragons equal to the cry to the pot. |
 | **The Spy** | ⚡ **On play:** Target another player and look at their hand. |
 | **The Usurer** | ⚡ **On play:** Take dragons from the pot equal to the cry. ◆ **Ongoing:** If you don't win the prestige outright (a split counts as losing), pay twice the cry into the pot before it is awarded. If you fold before the prestige, you owe nothing. |
