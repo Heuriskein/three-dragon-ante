@@ -32,5 +32,5 @@
 - [x] **15. Mirror chains.** *Decided: there's only one Mirror, so there are no chains. The Queen can cancel a redirected power. The Mirror moves one target only. Its owner counts as the originator when choosing the new target, so it can go back to the caster but not to themselves (Rulings).* Which target does The Mirror redirect when a power has two (The Magician, The Mercenary)? Can The Queen cancel a power after The Mirror redirects it? Note that The Mirror can never send a power back at its caster, because "another player" excludes the caster.
 - [ ] **16. Wording.**
   - ~~The Highwayman: does a skipped player count as "hasn't played yet"?~~ *Decided: yes, they pay (Rulings).*
-  - The Burglar and The Witch: what happens if the target's hand is empty? Can The Burglar give back the card it just took? *Decided: yes (Rulings).*
-  - The rank table's "Copies" row suggests duplicate cards, but every card is unique. Rename it "Cards".
+  - The Burglar and The Witch: what happens if the target's hand is empty? Can The Burglar give back the card it just took? *Decided: yes. If The Burglar was your last card, you have to give it back, so the "no effect" exception is gone (card text).*
+  - ~~The rank table's "Copies" row suggests duplicate cards.~~ *Renamed "Cards".*

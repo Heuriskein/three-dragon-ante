@@ -10,7 +10,7 @@
 
 | Rank | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Copies | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
+| Cards | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
 
 - **Dragons:** gold coins. There is no limit: a player who runs low simply takes more. 50 dragons each is a good starting pile.
 
@@ -218,7 +218,7 @@ Cards marked ✦ are the original designs.
 ### Rank 9: five cards
 | Name | Kind | Power |
 |---|---|---|
-| ✦ **The Burglar** | ⚡ | If the burglar was the last card in your hand, no effect. Otherwise, take a card from the hand of another player without looking. Give that player a card from your hand. |
+| ✦ **The Burglar** | ⚡ | Take a card from the hand of another player without looking. Then give that player a card from your hand. It may be the one you just took; if it was your only card, it has to be. |
 | **The Highwayman** | ⚡ | Each player who hasn't played a card yet this lap pays you 2 dragons. |
 | **The World** | ◆ | If you win the prestige, each other player still in pays you dragons equal to the cry. |
 | **The Herald** | ◆ | The cry counts as 9. If Temperance is also in play, both have no effect. |
@@ -279,5 +279,4 @@ Cards marked ✦ are the original designs.
   - When you choose the new target, you count as the player who used the power. "Another player" can therefore be the original caster, but never you. Everything else stays with the original caster: they still pay, take or look.
   - The Mirror moves only one target. If a power picks a player and a card in their tableau (The Mercenary), moving the player moves the card choice to the new player's tableau.
   - The Queen can still cancel a power after The Mirror has redirected it.
-- **The Burglar** may give back the card it just took.
 - **The Mirror against powers that hit everyone** (The Tower, The Moon, The Emperor): these powers don't target anyone, so The Mirror can't redirect them.
