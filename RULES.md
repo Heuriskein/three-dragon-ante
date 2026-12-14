@@ -28,6 +28,7 @@
 | **The crier** | The player who made the cry. The crier leads every lap and every betting round. |
 | **The ante** | Dragons every player pays into the pot at the start of a round. It equals the cry. |
 | **Roar** | Crying with The Dragon (13). |
+| **Brood** | Bet nothing in a betting round, if no one has bet yet this betting round (see 3.4). |
 | **The prestige** | Comparing tableaus at the end of the round to decide who wins the pot. |
 | **Discard pile** | The face-up pile of cards removed from tableaus during the round. |
 | **Still in** | Has not folded this round. |
