@@ -197,7 +197,7 @@ Cards marked ✦ are the original designs.
 ### Rank 7: seven cards
 | Name | Kind | Power |
 |---|---|---|
-| **The Lovers** | ◆ | If another rank-7 card is in your tableau at the prestige, The Lovers counts as rank 13. |
+| **The Lovers** | ◆ | If another rank-7 card is in your tableau at the prestige, The Lovers may count as rank 13. |
 | **The Juggler** | ⚡ | Immediately play another card from your hand. It activates. You skip your next turn this round. If you have no cards in hand, no effect. |
 | **The Hermit** | ◆ | While The Hermit is in your tableau, every card you play is played face down (see 4, Face-down cards). The Hermit itself is played face up. |
 | **The Merchant** | ⚡ | Swap a card in your hand with a card in your tableau, other than The Merchant. The card you put into play doesn't activate its on-play power. If you have no cards in hand, no effect. |
@@ -235,7 +235,7 @@ Cards marked ✦ are the original designs.
 ### Rank 11: three cards
 | Name | Kind | Power |
 |---|---|---|
-| **The Prince** | ◆ | If The King is in another player's tableau at the prestige, The Prince counts as rank 13. |
+| **The Prince** | ◆ | If The King is in another player's tableau at the prestige, The Prince may count as rank 13. |
 | **The Sun** | ⚡ | Every other player shows the table one card from their hand. Each player picks which card to show. |
 | **The Pilgrim** | ◆ | If you fold while The Pilgrim is in your tableau, take dragons equal to the cry from the pot as you fold. |
 

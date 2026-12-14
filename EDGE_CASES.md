@@ -24,7 +24,7 @@
 - [x] **11. Partly blocked powers.** *Fixed by the valid-targets rule (section 4): if any part of a power would be prevented, choose another target. Parts with "if" or "may" are exempt. With no valid target, the power has no effect. This also covers The Burglar and The Witch against an empty hand (16).* If The Armorer stops The Mercenary's steal, does the 5-dragon payment still happen? Does The Assassin still pay if The Priestess stops the fold?
   *Suggested fix:* a power that would be stopped can't target that player at all.
 - [x] **12. Effects that carry into the next round.** *Fixed: The Sorcerer, The Juggler and The Jailer now say "this round". They are the one stated exception to "nothing to remember" (Rulings).* The Sorcerer ("next card they play") and The Juggler ("skip your next turn") have nothing to apply to when played in lap 3. Add "this round". Both also need remembering, which contradicts the "nothing to remember" claim in sections 4 and 6.
-- [ ] **13. The Lovers and The Prince: automatic or optional?** RULES.md says they "count as" 13; NOTES.md says they "can count". Under The Hanged Man, the difference matters.
+- [x] **13. The Lovers and The Prince: automatic or optional?** *Decided: optional ("may count as 13"), so your own card never hurts you under The Hanged Man.* RULES.md says they "count as" 13; NOTES.md says they "can count". Under The Hanged Man, the difference matters.
 
 ## Smaller points
 
