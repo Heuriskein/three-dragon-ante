@@ -23,7 +23,7 @@
 | **Lap** | One trip around the table, in which each player still in plays one card. A round has three laps. |
 | **Tableau** | The cards a player has in play, face up in front of them. A player's cry is part of their tableau. |
 | **Holding the arrow** | Deciding whether to cry. A player who declines **passes the arrow** to their left (see 3.2). |
-| **The cry** | The first card played in the round. It sits in the nest, apart from all other cards. "The cry" also means the number on it: "dragons equal to the cry" means that many dragons. |
+| **The cry** | The first card played in the round. It sits in the nest, apart from all other cards. "The cry" also means the rank of the card played as the cry: "dragons equal to the cry" means that many dragons. |
 | **The nest** | The spot for the cry, in front of the crier and closer to the centre of the table than the rest of their tableau. A card in the nest has no power and can't be affected by powers (see 3.2). |
 | **The crier** | The player who made the cry. The crier leads every lap and every betting round. |
 | **The ante** | Dragons every player pays into the pot at the start of a round. It equals the cry. |
@@ -64,7 +64,7 @@ After each lap there is a **betting round** (3.4). There is no betting round bet
 ### 3.4 Betting
 A betting round begins with the crier, or with the next player to the crier's left who is still in, and goes left. On your turn you may:
 
-- **Check:** bet nothing, if no one has bet yet this betting round.
+- **Brood:** bet nothing, if no one has bet yet this betting round.
 - **Bet:** put in any amount from 1 dragon up to the cry, if no one has bet yet.
 - **Call:** match the current bet.
 - **Raise:** match the current bet, then add up to the cry more.
