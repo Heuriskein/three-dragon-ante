@@ -157,7 +157,7 @@ Cards marked ✦ are the original designs.
 ### Rank 2: two cards
 | Name | Kind | Power |
 |---|---|---|
-| **The Fool** | ⚡ | Choose a card in another player's tableau that has only an on-play power. Resolve that power now as if you had played it. The Fool stays rank 2. |
+| **The Fool** | ⚡ | Choose a card in another player's tableau that has only an on-play power. Resolve that power now as if you had played it ("this card" means The Fool). The Fool stays rank 2. |
 | **The Assassin** | ⚡ | Pay another player dragons equal to the cry. They fold. |
 
 ### Rank 3: three cards
@@ -191,7 +191,7 @@ Cards marked ✦ are the original designs.
 | **The Judge** | ⚡ | Name a rank. Discard every card of that rank from every tableau, except The Judge. |
 | **The Knight** | ⚡ | Challenge another player. Compare your highest card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. If either of you has no cards outside the nest, no effect. |
 | **The Jailer** | ⚡ | Choose another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn this round, one after the other. Both activate. If they have no next turn, the extra card goes in face down at the prestige (3.6). |
-| **The Mirror** | ↺ | When a power targets you or a card in your tableau, you may turn The Mirror sideways and choose a new target for that power. The new target must be one the power could legally target. |
+| **The Mirror** | ↺ | When a power targets you or a card in your tableau, you may turn The Mirror sideways and move that one target to a new one. Choose it as if you had used the power: it must be legal, and it can be the original caster, but not you. |
 | **The Moon** | ⚡ | Every player with cards in hand passes one card from their hand to the next player on their left who also has cards in hand. |
 
 ### Rank 7: seven cards
@@ -211,7 +211,7 @@ Cards marked ✦ are the original designs.
 | **The Armorer** | ◆ | No other player can discard, swap, steal or move cards in your tableau. |
 | **The Emperor** | ⚡ | Every player still in, you included, adds dragons equal to the cry to the pot. |
 | **The Spy** | ⚡ | Look at another player's hand. |
-| **The Usurer** | ⚡ ◆ | Take dragons from the pot equal to the cry. If you reach the prestige and don't win it, pay twice the cry into the pot before it is awarded. If you fold before the prestige, you owe nothing. |
+| **The Usurer** | ⚡ ◆ | Take dragons from the pot equal to the cry. If The Usurer is in your tableau at the prestige and you don't win outright (a split counts as losing), pay twice the cry into the pot before it is awarded. If you fold before the prestige, you owe nothing. |
 | **The Cleric** | ⚡ | Swap a card in your hand with the top card of the discard pile. If you have no cards in hand, or the pile is empty, no effect. |
 | **The Gravedigger** | ⚡ | Discard a card from your hand and draw a replacement from the deck. If you have no cards in hand, no effect. |
 
@@ -220,7 +220,7 @@ Cards marked ✦ are the original designs.
 |---|---|---|
 | ✦ **The Burglar** | ⚡ | Take a card from the hand of another player without looking. Then give that player a card from your hand. It may be the one you just took; if it was your only card, it has to be. |
 | **The Highwayman** | ⚡ | Each player who hasn't played a card yet this lap pays you 2 dragons. |
-| **The World** | ◆ | If you win the prestige, each other player still in pays you dragons equal to the cry. |
+| **The World** | ◆ | If you win the prestige outright (not a split), each other player still in pays you dragons equal to the cry. |
 | **The Herald** | ◆ | The value of the cry is 9 (the cry card's rank at the prestige is unaffected). If Temperance is also in play, both have no effect. |
 | **The Beggar** | ⚡ | If your tableau holds the lowest face-up card in any tableau, cries included (ties count), take 5 dragons from the pot. Otherwise, take 1. |
 
