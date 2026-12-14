@@ -140,6 +140,7 @@ Every power is one of three kinds. Each power on a card starts with its kind.
 - **Payments:** before the prestige, you may fold instead of paying for another player's power (3.5).
 - **Taking from the pot:** if a power takes more than the pot holds, take what's there. The Tax Collector is the exception.
 - **Hand size:** every power that gives you a card also takes one away, so you never hold more cards than you started with. The Juggler and The Jailer change *when* you play. If The Jailer leaves you holding a card when the round ends, it goes into your tableau at the prestige (3.6).
+- **Delayed effects:** The Sorcerer, The Juggler and The Jailer are the only powers whose effects you have to remember. They all end with the round.
 - **Rule changes can't be blocked.** These are The Hanged Man, The Herald, Temperance and the extra betting round from The King. Neither can players' changes to their own cards' ranks, such as The Lovers and The Prince, or The Champion's tie rule.
 - **Protection from The Priestess** stops every other player's power that would affect you or any of your cards, in hand or in play, except The Priestess herself. That includes making you pay, fold or skip a turn (The Jailer), cancelling your next power (The Sorcerer), and putting a card into your tableau (The Devil). Powers that hit everyone skip you. With The Moon, you neither pass nor receive a card: the passing goes straight past you. Rule changes still apply to you (see above).
 - **Protection from The Armorer** is a smaller version of The Priestess's. It only stops other players' powers that would discard, swap, steal or move cards in your tableau. Your hand isn't protected, you can still be made to pay or fold, and other players can still put cards into your tableau (such as The Devil). Powers that hit everyone, such as The Tower, skip your tableau.
@@ -197,7 +198,7 @@ Cards marked ✦ are the original designs.
 ### Rank 7: seven cards
 | Name | Power |
 |---|---|
-| **The Lovers** | ◆ **Ongoing:** If another rank-7 card is in your tableau at the prestige, The Lovers may count as rank 14. Your cry and your revealed face-down cards count as that other 7 (see Rulings). |
+| **The Lovers** | ◆ **Ongoing:** If another rank-7 card is in your tableau at the prestige, The Lovers may count as rank 14. Your cry and your revealed face-down cards count as that other 7. |
 | **The Juggler** | ⚡ **On play:** If you have no cards in hand, no effect. Otherwise, immediately play another card from your hand. It activates. You skip your next turn this round. |
 | **The Hermit** | ◆ **Ongoing:** Every card you play is played face down (see 4, Face-down cards). The Hermit itself is played face up. |
 | **The Merchant** | ⚡ **On play:** If you have no cards in hand, no effect. Otherwise, swap a card in your hand with a card in your tableau, other than The Merchant. The card you put into play doesn't activate its on-play power. |
@@ -249,38 +250,3 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | ✦ **The Dragon** | No effect. |
-
-## 6. Rulings
-
-- **The Fool copying The Miser:** you take half the pot and fold.
-- **The Fool copying The Thief:** the swapped card is The Fool, since it is "this card".
-- **The Fool's limits:** it can't copy The Priestess, The Hanged Man, The Mirror, The Usurer, The Queen or any other card with an ongoing or reaction power. Those powers live in the card, so a copy would need someone to remember it.
-- **Ongoing powers move with the card.** If The Thief takes a Hanged Man, the reversal stays on: it is still in a tableau. If The Executioner discards it, the reversal ends.
-- **The Devil** works for whoever's tableau it is in, like any ongoing power:
-  - It counts as a rank-5 card in that tableau at the prestige. The player who played it has one card fewer.
-  - The Thief, The Wizard, The Magician and The Mercenary can move it, including into your own tableau.
-  - If it reaches play without its on-play power, it lands in your own tableau and its ongoing power works on you. That happens when you play it under The Sorcerer, or put it into play with The Merchant or The Necromancer.
-  - Discarding it frees whoever held it, for example with The Executioner, The Knight or The Judge naming 5.
-  - Its payment is made at the start of every betting round, including the extra one from The King.
-- **The Hanged Man as your last card:** you fold, your tableau is discarded and the reversal ends before it starts. In practice, it has to be played in the first or second lap. Ways around that:
-  - Cry with it. It has no power in the nest, so nothing happens, but you avoid the fold.
-  - The Jailer gives you two plays in the third lap: play The Hanged Man first, while you still hold a card.
-  - The Necromancer, played late, can raise a discarded Hanged Man into play. Its on-play power doesn't activate, so you show nothing and don't fold.
-  - The Merchant puts it into play without its on-play power, which means without the reveal. The same goes for a Hanged Man played by a player under The Sorcerer.
-  - Under The Hermit it is played face down, so it never has any power, not even at the prestige.
-- **Nothing to remember:** a skipped on-play power is simply over. Whether an ongoing power works can always be read from the table: the card must be face up, in a tableau, and outside the nest. Cards turned face up at the prestige don't count: they never have powers. The only things to remember are the delayed effects of The Sorcerer, The Juggler and The Jailer, and those all end with the round.
-- **Pairing The Lovers:**
-  - The other 7 can be anywhere in your tableau, including the nest. The Lovers only checks its rank, so the nest doesn't stop it. Discarding The Lovers itself still breaks the pair, for example with The Judge naming 7.
-  - A face-down 7 counts once it is revealed at the prestige, because its rank is known by then.
-  - The Lovers itself works only if it's face up. A face-down Lovers has no power, so when it is revealed at the prestige it is just a 7.
-- **The Herald and Temperance change the cry for betting and for powers.** They don't change the cry card's rank at the prestige, or an ante already paid.
-- **The Usurer and The World** make payments at the prestige, so the player who owes them can't fold to escape (3.5).
-- **The Usurer's debt goes with the card.** Its payment is part of its ongoing power, so it works for whoever's tableau it is in. If The Thief, The Wizard or The Magician moves The Usurer into another tableau, the new owner owes the payment at the prestige. The dragons taken when it was played stay with the player who played it. If The Usurer is discarded, nobody owes anything.
-- **A split pot counts as losing,** for The Usurer and The World alike. The World pays nothing to a player who split the pot. A player who holds The Usurer pays twice the cry into the pot even if they are one of the players splitting it. The payment goes in before the split, so splitting two ways, they get half of it back.
-- **Your own powers don't let you fold** (3.5). A player holding The Usurer can't escape it by playing The Emperor and folding to their own payment, and a player holding The Pilgrim can't collect from it that way.
-- **The Highwayman and skipped turns:** a player who skipped their turn this lap (The Jailer, The Juggler) hasn't played yet, so they pay.
-- **Redirecting with The Mirror:**
-  - When you choose the new target, you count as the player who used the power. "Another player" can therefore be the original caster, but never you. Everything else stays with the original caster: they still pay, take or look.
-  - The Mirror moves only one target. If a power picks a player and a card in their tableau (The Mercenary), moving the player moves the card choice to the new player's tableau.
-  - The Queen can still cancel a power after The Mirror has redirected it.
-- **The Mirror against powers that hit everyone** (The Tower, The Moon, The Emperor): these powers don't target anyone, so The Mirror can't redirect them.

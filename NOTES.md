@@ -22,6 +22,16 @@ In practice, the betting round after the second lap is usually the last one that
 - Another player's Moneylender, Highwayman or Emperor also gives a Usurer holder a chance to fold. Your own doesn't: you can't fold to your own powers.
 - **Passing the debt.** The Usurer's debt belongs to whoever has the card at the prestige. Take the cry with it, then use The Thief, The Wizard or The Magician to move it into a losing player's tableau. They now owe the winner, and you keep what you took.
 
+## Playing The Hanged Man Late
+
+Playing The Hanged Man as your last card makes you fold, which discards it before the reversal starts. So it normally has to be played in the first or second lap, which gives the table time to answer it. Ways to get it out later:
+
+- **Cry with it.** It has no power in the nest, so you don't fold, but you don't get the reversal either. It just sets a 3-dragon ante.
+- **The Jailer** gives you two plays in the third lap. Play The Hanged Man first, while you still hold a card.
+- **The Necromancer**, played late, can raise a discarded Hanged Man. Its on-play power doesn't activate, so you show nothing and don't fold.
+- **The Merchant** swaps it into play without its on-play power, so you skip the reveal and the fold. The same happens if another player's Sorcerer hits you before you play it.
+- **The Hermit** doesn't help: under it, The Hanged Man goes in face down and never has a power.
+
 ## The Best Possible Opening Hand
 
 ### The Priestess, The Dragon and The King (1, 13, 12)
