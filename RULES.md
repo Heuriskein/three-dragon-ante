@@ -188,7 +188,7 @@ Cards marked ✦ are the original designs.
 | **The Lovers** | ◆ **Ongoing:** If another rank-7 card is in your tableau at the prestige, The Lovers may count as rank 14. Your cry and your revealed face-down cards count as that other 7. |
 | **The Juggler** | ⚡ **On play:** If you have no cards in hand, no effect. Otherwise, immediately play another card from your hand. It activates. You skip your next turn this round. |
 | **The Hermit** | ◆ **Ongoing:** Every card you play is played face down (see 4, Face-down cards). The Hermit itself is played face up. |
-| **The Merchant** | ⚡ **On play:** If you have no cards in hand, no effect. Otherwise, swap a card in your hand with a card in your tableau, other than The Merchant. The card you put into play doesn't activate its on-play power. |
+| **The Merchant** | ⚡ **On play:** If you have no cards in hand, no effect. Otherwise, target a card in your tableau, other than The Merchant, and swap it with a card in your hand. The card you put into play doesn't activate its on-play power. |
 | **The Star** | ⚡ **On play:** If you have no cards in hand, no effect. Otherwise, look at the top three cards of the deck. You may swap one card from your hand with one of them. Put the three back in any order. |
 | **The Sorcerer** | ⚡ **On play:** Target another player. The next card they play this round doesn't activate its on-play power. |
 | **The Wheel of Fortune** | ⚡ **On play:** Target two other players with the same number of cards in hand. They swap hands. |
