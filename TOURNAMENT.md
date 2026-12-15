@@ -27,8 +27,10 @@ Tournament play uses every rule in RULES.md, except where this file changes it. 
 If you have to pay more dragons than you have, for any reason, pay what you have. You don't pay the rest. You are now **broke** for the rest of the round.
 
 ### 3.2 While you're broke
-- **You pay nothing.** Any payment you would make, you don't. This includes antes, bets, calls, raises, passing the arrow, and the payments of The Devil, The Emperor, The Usurer, The World, The Moneylender and The Highwayman. When a power gives you the choice to pay or fold, you may choose to pay, and you pay nothing.
+- **You pay nothing.** Any payment you would make, you don't. This includes antes, bets, calls, raises, passing the arrow, and the payments of The Devil, The Emperor, The Usurer and The World.
+- **You can't pay to stay in.** When a power says you pay or fold (The Moneylender, The Highwayman, or another player's Emperor), you must fold.
 - **You gain nothing.** You can't take or receive dragons from any source except by winning the pot. Powers that would give you dragons (The Miser, The Tax Collector, The Usurer, The Beggar, The Bard, The King, The Pilgrim, The World) give you none, and anyone who would pay you (passing the arrow, The Assassin) keeps those dragons. Everything else those powers do still happens: The Miser still folds you, and The Tax Collector still folds you if the pot is too small.
+- **You can still be targeted.** A power that would pay you can still target you; only the payment is skipped. For example, The Assassin can target a broke player and fold them without paying anything.
 - **You still play.** You play cards, use powers and count at the prestige as normal. You still take part in betting, but every call or raise you make costs you nothing.
 
 ### 3.3 Going out
