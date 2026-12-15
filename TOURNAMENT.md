@@ -8,8 +8,8 @@ Tournament play uses every rule in RULES.md, except where this file changes it. 
 
 ## 1. The Stake
 
-- Every player starts with the same number of dragons: **50** is standard.
-- There is no bank. Nobody can buy in again or take more dragons. The dragons on the table at the start are all the dragons there will ever be.
+- Every player starts with **250 dragons**.
+- Nobody can buy in again or take more dragons when they run low. The only new dragons come from the stipend (5.1).
 - This replaces the Dragons entry in Components [1].
 
 ## 2. Glossary Additions
@@ -20,7 +20,7 @@ Tournament play uses every rule in RULES.md, except where this file changes it. 
 | **All in** | Having put your whole stack into the pot during a round (see 4). |
 | **Side pot** | A separate pot that an all-in player can't win (see 4.2). |
 | **Main pot** | The first pot of the round. Every player still in can win it. |
-| **Out** | Knocked out of the tournament (see 6). |
+| **Stipend** | The 10 dragons every player gains at the end of each round (see 5.1). |
 
 ## 3. Paying When You're Short
 
@@ -71,20 +71,16 @@ The all-in player is in every pot that existed before their side pot, but not in
 
 ## 5. Ending the Tournament
 
-### 5.1 Length
-Before play, agree how long the tournament lasts. The standard length is **three deals per starting player**: 12 rounds for 4 players. A redeal after everyone passes the arrow [3.2] doesn't count as a round.
+### 5.1 The stipend
+At the end of every round, after the pot is awarded, every player takes **10 dragons** from the bank. A redeal after everyone passes the arrow [3.2] isn't a round, so it pays no stipend.
 
-The tournament ends at the end of the last round, or earlier if one player holds every dragon.
+### 5.2 Winning
+After the stipend, check every player's stack. If anyone has **500 dragons or more**, the tournament ends and the player with the most dragons wins.
 
-### 5.2 Final standings
-- The player with the most dragons wins.
-- Players who are out rank below everyone still playing, in the reverse order they went out.
-- If players tie on dragons, they share the place. If the table wants a single winner, the tied players play one more round among themselves, starting with whatever they have.
+If players tie for most, they share the win. If the table wants a single winner, keep playing rounds until one of them leads after a round.
 
-## 6. Going Out
+### 5.3 The clock
+The stipend means the tournament must end. Each round adds 10 dragons per player to the table, so the average stack grows by 10 a round. After 25 rounds the average is 500, so someone must have at least that many. In practice it ends well before then, because dragons pile up with whoever is winning.
 
-A player with no dragons at the end of a round is **out**. They take no further part in the tournament. Close up the seats; the deal passes to the left as normal, skipping them.
-
-If more than one player goes out in the same round, the one who had more dragons at the start of that round ranks higher.
-
-When only two players remain, play continues between them until the tournament ends.
+### 5.4 Nobody goes out
+Because the stipend comes before the check, no player ends a round with an empty stack. A player who goes all in and loses keeps playing with their 10 dragons.
