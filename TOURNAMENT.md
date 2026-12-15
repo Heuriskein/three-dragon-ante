@@ -9,7 +9,7 @@ Tournament play uses every rule in RULES.md, except where this file changes it. 
 ## 1. The Stake
 
 - Every player starts with **250 dragons**.
-- Nobody can buy in again or take more dragons when they run low. The only new dragons come from the stipend (4.1).
+- Nobody can buy in again or take more dragons when they run low. The only new dragons come from the hoard (4.1), and you only get them by winning a pot.
 - This replaces the Dragons entry in Components [1].
 
 ## 2. Glossary Additions
@@ -18,7 +18,7 @@ Tournament play uses every rule in RULES.md, except where this file changes it. 
 |---|---|
 | **Stack** | The dragons a player has in front of them, not counting the pot. |
 | **Broke** | Having reached 0 dragons during a round (see 3). |
-| **Stipend** | The 10 dragons every player gains at the end of each round (see 4.1). |
+| **The hoard** | The 10 dragons per player the bank puts into the pot at the start of each round (see 4.1). |
 | **Out** | Eliminated from the tournament (see 3.3). |
 
 ## 3. Going Broke
@@ -40,16 +40,18 @@ A broke player who doesn't win any of the pot, including by folding, is **out**.
 
 ## 4. Ending the Tournament
 
-### 4.1 The stipend
-At the end of every round, after the pot is awarded and broke players go out, every player still in the tournament takes **10 dragons** from the bank. A redeal after everyone passes the arrow [3.2] isn't a round, so it pays no stipend.
+### 4.1 The hoard
+At the start of every round, before the deal, the bank puts **10 dragons for each player still in the tournament** into the pot. This is the hoard. It belongs to nobody until the pot is won.
+
+If everyone passes the arrow and the cards are redealt [3.2], the hoard stays in the pot and the bank adds nothing more.
 
 ### 4.2 Winning
-After the stipend, check every player's stack. If anyone has **500 dragons or more**, the tournament ends and the player with the most dragons wins. If only one player is left in the tournament, they win.
+At the end of every round, after the pot is awarded and broke players go out, check every player's stack. If anyone has **500 dragons or more**, the tournament ends and the player with the most dragons wins. If only one player is left in the tournament, they win.
 
 If players tie for most, they share the win. If the table wants a single winner, keep playing rounds until one of them leads after a round.
 
 ### 4.3 The clock
-The stipend means the tournament must end. Each round adds 10 dragons per player to the table, and players who go out take nothing with them, so the average stack grows by at least 10 a round. After 25 rounds the average is at least 500, so someone must have that many. In practice it ends well before then, because dragons pile up with whoever is winning.
+The hoard means the tournament must end. Each round adds 10 dragons per player to the table, and by the end of the round they are all in someone's stack, and players who go out take nothing with them, so the average stack grows by at least 10 a round. After 25 rounds the average is at least 500, so someone must have that many. In practice it ends well before then, because dragons pile up with whoever is winning.
 
 ### 4.4 Final standings
 - Players still in the tournament rank by their stacks.
