@@ -30,7 +30,7 @@
 | **Roar** | Crying with The Dragon (13). |
 | **Brood** | Bet nothing in a betting round, if no one has bet yet this betting round (see 3.4). |
 | **The prestige** | Comparing tableaus at the end of the round to decide who wins the pot. |
-| **Discard pile** | The face-up pile of cards removed from tableaus during the round. |
+| **Discard pile** | The face-up pile of cards discarded during the round. Only its top card can be seen. |
 | **Still in** | Has not folded this round. |
 
 ## 3. Playing a Round
@@ -87,7 +87,7 @@ You may fold only:
 You must fold whenever a power says you do.
 
 When you fold:
-- your tableau goes face up to the discard pile, except for a cry, which stays in the nest (3.2);
+- your tableau goes face up to the discard pile, in any order you choose, except for a cry, which stays in the nest (3.2);
 - your hand goes face down to the bottom of the deck;
 - everything you have put into the pot stays there.
 
@@ -124,7 +124,7 @@ Every power is one of three kinds. Each power on a card starts with its kind.
 - **Valid targets:** a target is valid only if all of the power can happen to it. If any part would be prevented (for example by The Goddess, The Blacksmith, the nest or an empty hand), choose another target. Parts that begin with "if" or "may" don't count, because they are allowed not to happen. If there is no valid target, the power has no effect.
 - **Order:** an on-play power resolves fully before the next player acts. If several players want to react to the same power, go left from the player who played it. A cancelled power can't also be redirected.
 - **"Another player"** always means a player who is still in.
-- **Discarded** cards go face up to the top of the discard pile.
+- **Discarded** cards go face up on top of the discard pile. Keep the pile squared up: only its top card can be seen, and nobody may look through it unless a power says so.
 - **Moved cards keep their facing:** a face-down card stays face down.
 - **Taking from the pot:** if a power takes more than the pot holds, take what's there.
 - **Face-down cards** (from The Hermit) have no powers, even once revealed at the prestige. Their owner may look at them at any time. Powers that check rank skip them; powers that pick a card can pick one blind.
@@ -156,7 +156,7 @@ Cards marked ✦ are the original designs.
 |---|---|
 | ✦ **The Wizard** | ⚡ **On play:** Target another player with the same number of cards in play as you, and swap tableaus with them. Cries don't count, and they stay where they are. The Wizard does count, and moves with your tableau. |
 | **The Executioner** | ⚡ **On play:** Target another player with at least one face-up card outside the nest. Discard the highest-ranked face-up card in their tableau, not counting the nest. If cards tie for highest, its owner chooses which one goes. |
-| **The Necromancer** | ⚡ **On play:** Put any card from the discard pile into your tableau. |
+| **The Necromancer** | ⚡ **On play:** Look through the discard pile and put any card from it into your tableau. Then put the rest back in any order. |
 | **The Tax Collector** | ⚡ **On play:** Take dragons from the pot equal to the number of cards in all tableaus, cries and this card included. If the pot holds fewer, take nothing and fold. |
 
 ### Rank 5: five cards
