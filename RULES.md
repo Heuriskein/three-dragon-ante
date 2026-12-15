@@ -155,7 +155,7 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | ✦ **The Wizard** | ⚡ **On play:** Target another player with the same number of cards in play as you, and swap tableaus with them. Cries don't count, and they stay where they are. The Wizard does count, and moves with your tableau. |
-| **The Executioner** | ⚡ **On play:** Target another player with at least one card outside the nest. Discard the highest-ranked card in their tableau, not counting the nest. If cards tie for highest, its owner chooses which one goes. |
+| **The Executioner** | ⚡ **On play:** Target another player with at least one face-up card outside the nest. Discard the highest-ranked face-up card in their tableau, not counting the nest. If cards tie for highest, its owner chooses which one goes. |
 | **The Necromancer** | ⚡ **On play:** Put any card from the discard pile into your tableau. |
 | **The Tax Collector** | ⚡ **On play:** Take dragons from the pot equal to the number of cards in all tableaus, cries and this card included. If the pot holds fewer, take nothing and fold. |
 
@@ -173,7 +173,7 @@ Cards marked ✦ are the original designs.
 |---|---|
 | ✦ **The Thief** | ⚡ **On play:** Target a card in another player's tableau and swap this card with it. |
 | **The Judge** | ⚡ **On play:** Name a rank. Discard every card of that rank from every tableau, except The Judge. |
-| **The Knight** | ⚡ **On play:** Target another player to challenge. If either of you has no cards outside the nest, no effect. Otherwise, compare your highest card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. |
+| **The Knight** | ⚡ **On play:** Target another player with at least one face-up card outside the nest to challenge. Compare your highest face-up card in play with theirs, not counting the nest, and discard the lower one. If they tie, discard both. |
 | **The Jailer** | ⚡ **On play:** Target another player who hasn't played yet this lap. They skip their turn this lap and play an additional card on their next turn this round. If they have no next turn, the extra card goes in face down at the prestige (3.6). |
 | **The Mirror** | ↺ **Reaction:** When a power targets you or a card in your tableau, you may discard The Mirror from your tableau to redirect it to a new legal target, other than you or your cards. It can be the player who used the power. That player still does everything else the power says. |
 | **The Moon** | ⚡ **On play:** Every player with cards in hand passes one card from their hand to the next player on their left who also has cards in hand. |
