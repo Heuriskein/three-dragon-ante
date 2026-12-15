@@ -18,7 +18,7 @@ Tournament play uses every rule in RULES.md, except where this file changes it. 
 |---|---|
 | **Stack** | The dragons a player has in front of them, not counting the pot. |
 | **Broke** | Having reached 0 dragons during a round (see 3). |
-| **The hoard** | The 10 dragons per player the bank puts into the pot at the start of each round (see 4.1). |
+| **The hoard** | The 10 dragons per player the bank sets out beside the pot at the start of each round. Whoever wins the pot takes it too (see 4.1). |
 | **Out** | Eliminated from the tournament (see 3.3). |
 
 ## 3. Going Broke
@@ -41,9 +41,11 @@ A broke player who doesn't win any of the pot, including by folding, is **out**.
 ## 4. Ending the Tournament
 
 ### 4.1 The hoard
-At the start of every round, before the deal, the bank puts **10 dragons for each player still in the tournament** into the pot. This is the hoard. It belongs to nobody until the pot is won.
+At the start of every round, before the deal, the bank puts **10 dragons for each player still in the tournament** beside the pot. This is the **hoard**.
 
-If everyone passes the arrow and the cards are redealt [3.2], the hoard stays in the pot and the bank adds nothing more.
+- **The hoard is not part of the pot.** Powers that take from the pot or count what it holds (The Miser, The Tax Collector, The Usurer, The Beggar, The Bard, The King, The Pilgrim) ignore it. Nothing is ever paid into it.
+- **Whoever wins the pot takes the hoard too.** This includes a player who wins because everyone else folded. If the pot is split, split the hoard the same way.
+- If everyone passes the arrow and the cards are redealt [3.2], the hoard stays where it is and the bank adds nothing more.
 
 ### 4.2 Winning
 At the end of every round, after the pot is awarded and broke players go out, check every player's stack. If anyone has **500 dragons or more**, the tournament ends and the player with the most dragons wins. If only one player is left in the tournament, they win.
@@ -51,7 +53,7 @@ At the end of every round, after the pot is awarded and broke players go out, ch
 If players tie for most, they share the win. If the table wants a single winner, keep playing rounds until one of them leads after a round.
 
 ### 4.3 The clock
-The hoard means the tournament must end. Each round adds 10 dragons per player to the table, and by the end of the round they are all in someone's stack, and players who go out take nothing with them, so the average stack grows by at least 10 a round. After 25 rounds the average is at least 500, so someone must have that many. In practice it ends well before then, because dragons pile up with whoever is winning.
+The hoard means the tournament must end. Each round adds 10 dragons per player to the table, and by the end of the round they are all in someone's stack. Players who go out take nothing with them, so the average stack grows by at least 10 a round. After 25 rounds the average is at least 500, so someone must have that many. In practice it ends well before then, because dragons pile up with whoever is winning.
 
 ### 4.4 Final standings
 - Players still in the tournament rank by their stacks.
@@ -59,4 +61,4 @@ The hoard means the tournament must end. Each round adds 10 dragons per player t
 
 ## 5. Odd Dragons
 
-When the pot is split, any odd dragons go to the tied player nearest the dealer's left. (This replaces the rule that they stay in the pot [3.6], so no dragons are left behind when the tournament ends.)
+When the pot and hoard are split, any odd dragons go to the tied player nearest the dealer's left. (This replaces the rule that they stay in the pot [3.6], so no dragons are left behind when the tournament ends.)
