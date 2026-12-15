@@ -155,7 +155,7 @@ Cards marked ✦ are the original designs.
 | Name | Power |
 |---|---|
 | ✦ **The Wizard** | ⚡ **On play:** Target another player with the same number of cards in play as you, and swap tableaus with them. Cries don't count, and they stay where they are. The Wizard does count, and moves with your tableau. |
-| **The Executioner** | ⚡ **On play:** Target another player. If they have no cards outside the nest, no effect. Otherwise, discard the highest-ranked card in their tableau, not counting the nest. If cards tie for highest, its owner chooses which one goes. |
+| **The Executioner** | ⚡ **On play:** Target another player with at least one card outside the nest. Discard the highest-ranked card in their tableau, not counting the nest. If cards tie for highest, its owner chooses which one goes. |
 | **The Necromancer** | ⚡ **On play:** Put any card from the discard pile into your tableau. |
 | **The Tax Collector** | ⚡ **On play:** Take dragons from the pot equal to the number of cards in all tableaus, cries and this card included. If the pot holds fewer, take nothing and fold. |
 
