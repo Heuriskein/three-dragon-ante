@@ -87,8 +87,7 @@ You may fold only:
 You must fold whenever a power says you do.
 
 When you fold:
-- your tableau goes face up to the discard pile, in any order you choose, except for a cry, which stays in the nest (3.2);
-- your hand goes face down to the bottom of the deck;
+- your tableau and your hand go face up to the discard pile, in any order you choose, except for a cry, which stays in the nest (3.2);
 - everything you have put into the pot stays there.
 
 If only one player is still in, they win the pot at once and the round ends.
@@ -124,7 +123,7 @@ Every power is one of three kinds. Each power on a card starts with its kind.
 - **Valid targets:** a target is valid only if all of the power can happen to it. If any part would be prevented (for example by The Goddess, The Blacksmith, the nest or an empty hand), choose another target. Parts that begin with "if" or "may" don't count, because they are allowed not to happen. If there is no valid target, the power has no effect.
 - **Order:** an on-play power resolves fully before the next player acts. If several players want to react to the same power, go left from the player who played it. A cancelled power can't also be redirected.
 - **"Another player"** always means a player who is still in.
-- **Discarded** cards go face up on top of the discard pile. Keep the pile squared up: only its top card can be seen, and nobody may look through it unless a power says so.
+- **Discarded** cards go face up on top of the discard pile, and everyone sees each one as it is discarded. Keep the pile squared up: only its top card can be seen, and nobody may look through it unless a power says so.
 - **Moved cards keep their facing:** a face-down card stays face down.
 - **Taking from the pot:** if a power takes more than the pot holds, take what's there.
 - **Face-down cards** (from The Hermit) have no powers, even once revealed at the prestige. Their owner may look at them at any time. Powers that check rank skip them; powers that pick a card can pick one blind.
