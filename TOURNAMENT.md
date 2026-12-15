@@ -31,7 +31,7 @@ If you have to pay more dragons than you have, for any reason, pay what you have
 - **You can't pay to stay in.** When a power says you pay or fold (The Moneylender, The Highwayman, or another player's Emperor), you must fold.
 - **You gain nothing.** You can't take or receive dragons from any source except by winning the pot. Powers that would give you dragons (The Miser, The Tax Collector, The Usurer, The Beggar, The Bard, The King, The Pilgrim, The World) give you none, and anyone who would pay you (passing the arrow, The Assassin) keeps those dragons. Everything else those powers do still happens: The Miser still folds you, and The Tax Collector still folds you if the pot is too small.
 - **You can still be targeted.** A power that would pay you can still target you; only the payment is skipped. For example, The Assassin can target a broke player and fold them without paying anything.
-- **You still play.** You play cards, use powers and count at the prestige as normal. You still take part in betting, but every call or raise you make costs you nothing.
+- **You still play.** You play cards, use powers and count at the prestige as normal. In betting, you may brood, call (which costs you nothing) or fold, but you **can't bet or raise**.
 
 ### 3.3 Going out
 At the prestige, a broke player who wins the pot, or shares it in a split, takes their winnings as normal and is no longer broke.
