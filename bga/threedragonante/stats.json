@@ -1,0 +1,10 @@
+{
+  "table": {
+    "rounds_played": { "id": 10, "name": "Rounds played", "type": "int" }
+  },
+  "player": {
+    "pots_won": { "id": 10, "name": "Pots won", "type": "int" },
+    "final_stack": { "id": 11, "name": "Final stack (dragons)", "type": "int" },
+    "round_out": { "id": 12, "name": "Round went out (0 = never)", "type": "int" }
+  }
+}

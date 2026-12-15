@@ -1,0 +1,112 @@
+/* Three Dragon Ante — Tournament Play */
+
+#tda {
+    --gold: #c9a227;
+    --felt: #1f3b2d;
+    --ink: #2a2118;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: var(--ink);
+}
+
+.tda-hidden { display: none !important; }
+.tda-lbl { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; opacity: .75; }
+.tda-none { font-style: italic; opacity: .6; padding: 6px; }
+
+/* Table strip */
+#tda-table {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
+    background: var(--felt); color: #f3ead2; border-radius: 10px; padding: 10px 14px; margin-bottom: 10px;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, .45);
+}
+#tda-table .tda-lbl { color: #e8dcb5; }
+.tda-stat { display: flex; flex-direction: column; align-items: center; min-width: 54px; }
+.tda-stat span:last-child { font-size: 20px; font-weight: bold; }
+.tda-pile { display: flex; flex-direction: column; align-items: center; gap: 3px; position: relative; }
+.tda-pile .tda-card { width: 64px; height: 90px; }
+.tda-pile .tda-card .tda-text { display: none; }
+.tda-pile .tda-card .tda-name { font-size: 10px; margin-top: 22px; }
+#tda-deck { display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: bold; color: #f3ead2; }
+.tda-count { position: absolute; bottom: 2px; right: 4px; font-size: 11px; background: rgba(0,0,0,.6); color: #fff; border-radius: 6px; padding: 0 4px; }
+.tda-coin::before { content: '◉ '; color: var(--gold); }
+
+/* Cards */
+.tda-card {
+    position: relative; box-sizing: border-box;
+    width: 104px; height: 146px; flex: 0 0 auto;
+    border-radius: 8px; border: 2px solid #6b5418;
+    background: linear-gradient(160deg, #fbf4df 0%, #efe1b8 100%);
+    padding: 4px 5px; overflow: hidden; color: var(--ink);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .35);
+    transition: transform .12s, box-shadow .12s;
+}
+.tda-rank {
+    position: absolute; top: 3px; left: 5px; font-size: 22px; font-weight: bold; line-height: 1;
+}
+.tda-kinds { position: absolute; top: 4px; right: 5px; font-size: 13px; }
+.tda-name { margin: 22px 0 3px; font-weight: bold; font-size: 12px; line-height: 1.1; text-align: center; }
+.tda-text { font-size: 8.5px; line-height: 1.18; text-align: left; }
+.tda-back {
+    background: repeating-linear-gradient(45deg, #5a1d1d 0 6px, #7a2a2a 6px 12px);
+    border-color: var(--gold);
+}
+.tda-back-mark { color: var(--gold); font-size: 34px; text-align: center; margin-top: 40px; }
+.tda-empty { background: rgba(255,255,255,.08); border: 2px dashed rgba(255,255,255,.3); box-shadow: none; }
+
+/* Rank tints: low ranks strong powers, high ranks big numbers */
+.tda-r1, .tda-r2, .tda-r3 { border-color: #3f6fb0; }
+.tda-r4, .tda-r5, .tda-r6 { border-color: #3d8a5a; }
+.tda-r7, .tda-r8, .tda-r9 { border-color: #8a6d1f; }
+.tda-r10, .tda-r11, .tda-r12 { border-color: #9a3b2f; }
+.tda-r13 { border-color: #000; background: linear-gradient(160deg, #ffe9a6, #d4a72c); }
+
+.tda-fd { filter: saturate(.3) brightness(.92); }
+.tda-fd::after {
+    content: '▼'; position: absolute; bottom: 2px; right: 4px; font-size: 11px; color: #5a1d1d;
+}
+.tda-in-nest { box-shadow: 0 0 0 3px var(--gold), 0 2px 6px rgba(0,0,0,.4); }
+
+/* Players */
+#tda-players { display: flex; flex-direction: column; gap: 8px; }
+.tda-player {
+    background: rgba(255, 252, 240, .85); border: 1px solid #cbb88a; border-radius: 10px; padding: 6px 10px 8px;
+}
+.tda-p-folded { opacity: .65; }
+.tda-p-out { opacity: .4; }
+.tda-phead { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 5px; }
+.tda-pname { font-weight: bold; font-size: 15px; margin-right: 4px; }
+.tda-badge {
+    font-size: 11px; padding: 1px 7px; border-radius: 10px; background: #e6dcc0; border: 1px solid #b9a46d;
+}
+.tda-b-crier { background: var(--gold); color: #fff; border-color: #8a6d1f; }
+.tda-b-out { background: #444; color: #fff; }
+.tda-b-fold { background: #999; color: #fff; }
+.tda-b-broke { background: #b03a2e; color: #fff; }
+.tda-b-devil { background: #4b0f0f; color: #ffd; }
+.tda-b-bet { background: #2d5d8a; color: #fff; }
+.tda-prow { display: flex; align-items: flex-start; gap: 12px; }
+.tda-nest { padding-right: 12px; border-right: 2px dotted #b9a46d; }
+.tda-tableau { display: flex; flex-wrap: wrap; gap: 6px; }
+.tda-handcount { font-size: 12px; margin-top: 4px; opacity: .8; }
+
+/* Hand and choice tray */
+#tda-hand-wrap, #tda-tray {
+    background: rgba(255, 252, 240, .9); border: 2px solid var(--gold); border-radius: 10px;
+    padding: 6px 10px 10px; margin-bottom: 10px;
+}
+#tda-hand, #tda-tray-cards { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+#tda-hand .tda-card, #tda-tray-cards .tda-card { width: 120px; height: 168px; }
+#tda-hand .tda-text, #tda-tray-cards .tda-text { font-size: 9.5px; }
+
+/* Selectable */
+.tda-selectable { cursor: pointer; box-shadow: 0 0 0 3px #2e86de, 0 2px 8px rgba(0,0,0,.4); }
+.tda-card.tda-selectable:hover { transform: translateY(-4px); }
+.tda-player.tda-selectable { background: #e3f0ff; }
+
+.tda-tip { max-width: 260px; font-size: 13px; line-height: 1.35; }
+
+@media (max-width: 640px) {
+    .tda-card { width: 84px; height: 120px; }
+    .tda-text { font-size: 7.5px; }
+    .tda-name { font-size: 11px; margin-top: 20px; }
+    #tda-hand .tda-card, #tda-tray-cards .tda-card { width: 104px; height: 150px; }
+}

@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../threedragonante/threedragonante.css">
+<style>body{background:#e9e2cf;margin:0;padding:8px;font-family:sans-serif} #page-title{background:#fff;padding:8px;margin-bottom:8px;border-radius:6px} #generalactions button{margin:2px;padding:4px 8px}</style>
+</head><body>
+<div id="page-title"><span id="pagemaintitletext"></span><div id="generalactions"></div></div>
+<div id="game_play_area"></div>
+<script>
+window._ = s => s;
+window.dojo = {
+  byId: id => typeof id === 'string' ? document.getElementById(id) : id,
+  addClass: (n, c) => n.classList.add(c), removeClass: (n, c) => n.classList.remove(c),
+  query: sel => Array.from(document.querySelectorAll(sel)),
+  subscribe: () => {},
+};
+window.ebg = { core: { gamegui: function () {} } };
+let factory;
+window.define = (deps, f) => { factory = f; };
+</script>
+<script src="../../threedragonante/threedragonante.js"></script>
+<script>
+fetch('snap.json').then(r => r.json()).then(d => {
+  const proto = {
+    format_string_recursive(log, args) { return log.replace(/\$\{(\w+)\}/g, (m, k) => args[k] && args[k].log ? this.format_string_recursive(args[k].log, args[k].args) : (k in args ? args[k] : m)); },
+    addTooltipHtml() {}, removeActionButtons() { document.getElementById('generalactions').innerHTML = ''; },
+    addActionButton(id, label, cb, d2, b, color) { const b2 = document.createElement('button'); b2.id = id; b2.textContent = label; b2.onclick = cb; b2.style.background = color === 'red' ? '#c33' : color === 'gray' ? '#999' : '#2e86de'; b2.style.color = '#fff'; document.getElementById('generalactions').appendChild(b2); },
+    isCurrentPlayerActive() { return true; }, bgaPerformAction(a, args) { document.title = 'chose ' + args.choice; },
+    notifqueue: { setSynchronous() {} },
+  };
+  const Cls = factory(dojo, (name, base, def) => { const C = function () { def.constructor.call(this); }; Object.assign(C.prototype, proto, def); return C; });
+  const g = new Cls(); g.player_id = 101; g.gamedatas = { players: d.players, cards: d.cards, view: d.view };
+  g.setup(g.gamedatas);
+  document.getElementById('pagemaintitletext').textContent = 'You ' + g.format_string_recursive(d.pending.prompt, d.pending.args);
+  g.onUpdateActionButtons('decision', { _private: { options: d.pending.options } });
+});
+</script></body></html>
